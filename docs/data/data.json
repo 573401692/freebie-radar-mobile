@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T09:34:20.730Z",
-  "startedAt": "2026-12-03T09:34:19.286Z",
+  "generatedAt": "2026-12-04T07:02:05.067Z",
+  "startedAt": "2026-12-04T07:02:03.680Z",
   "total": 168,
-  "newCount": 24,
+  "newCount": 28,
   "stats": {
-    "epic": 2,
-    "steam": 1,
+    "epic": 1,
+    "steam": 2,
     "gamerpower": 60,
     "github-free-for-dev": 60,
     "v2ex-free": 10,
@@ -15,29 +15,11 @@
   "failed": [],
   "items": [
     {
-      "id": "f0a333114190492c84a9decd2bb43875",
-      "source": "epic",
-      "sourceName": "Epic Games",
-      "url": "https://store.epicgames.com/zh-CN/p/3435439bd89847608f5299fb297d1466",
-      "title": "【本周免费】Bread and Fred",
-      "summary": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain. · 原价 ¥47.00",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "expiresAt": "2026-12-03T16:00:00.000Z",
-      "publishedAt": "2026-11-26T16:00:00.000Z",
-      "tags": [
-        "epic",
-        "当前免费"
-      ]
-    },
-    {
       "id": "72bd05148adb4e2cacb8b2efaa4c0297",
       "source": "epic",
       "sourceName": "Epic Games",
       "url": "https://store.epicgames.com/zh-CN/p/e87a7fa33e704dedb97a9927f0750857",
-      "title": "【即将免费】Strange Antiquities",
+      "title": "【本周免费】Strange Antiquities",
       "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets. · 原价 ¥56.00",
       "kind": "freebie",
       "category": "game",
@@ -47,7 +29,25 @@
       "publishedAt": "2026-12-03T16:00:00.000Z",
       "tags": [
         "epic",
-        "即将免费"
+        "当前免费"
+      ]
+    },
+    {
+      "id": "844890",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/",
+      "title": "《战舰世界》—入门包：石锤号",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
       ]
     },
     {
@@ -66,6 +66,132 @@
       "tags": [
         "steam",
         "限时免费"
+      ]
+    },
+    {
+      "id": "3872",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+      "title": "DUNK Playtest Steam Key Giveaway",
+      "summary": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
+      "publishedAt": "2026-12-03 15:27:47",
+      "expiresAt": "2026-12-06 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "1294",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/die-young",
+      "title": "Die Young (IndieGala) Giveaway",
+      "summary": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "publishedAt": "2026-12-03 13:09:24",
+      "expiresAt": null,
+      "tags": [
+        "gamerpower",
+        "PC, DRM-Free"
+      ]
+    },
+    {
+      "id": "3871",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway",
+      "title": "World of Warships: Holiday Pack Giveaway",
+      "summary": "Celebrate the holiday season with a free Tier IX warship of your choice, a bonus bundle and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever.…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119aa3241db.jpg",
+      "publishedAt": "2026-12-03 11:36:51",
+      "expiresAt": "2026-12-31 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC"
+      ]
+    },
+    {
+      "id": "3869",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "summary": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
+      "publishedAt": "2026-12-03 11:00:16",
+      "expiresAt": "2026-12-10 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3825",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "summary": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+      "publishedAt": "2026-12-03 08:42:48",
+      "expiresAt": "2026-12-07 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3868",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
+      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
+      "summary": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear! Please note the base game 3on3 FreeStyle: Rebound (free-to-play) is required to enjoy this DLC content…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
+      "publishedAt": "2026-12-03 08:41:48",
+      "expiresAt": "2026-12-29 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3867",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/edge-of-memories-legacy-costume-pack-steam-giveaway",
+      "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
+      "summary": "Claim Edge of Memories - Legacy Costume Pack (DLC) for free on Steam and unlock cool outfits! Please note the base game is required to enjoy this DLC content.",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b116e6f89427.jpg",
+      "publishedAt": "2026-12-03 08:28:15",
+      "expiresAt": "2026-12-17 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
       ]
     },
     {
@@ -177,39 +303,21 @@
       ]
     },
     {
-      "id": "3857",
+      "id": "3855",
       "source": "gamerpower",
       "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-      "title": "Bread and Fred (Epic Games) Giveaway",
-      "summary": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two players must cooperate to climb to the top of a snowy mountain.",
+      "url": "https://www.gamerpower.com/open/world-of-warships-black-friday-giveaway",
+      "title": "World of Warships: Black Friday Giveaway",
+      "summary": "New World of Warships players can unlock $300 worth of in-game rewards, including a Premium battleship, Premium Account time, Supercontainers and more.",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg",
-      "publishedAt": "2026-11-26 11:01:56",
-      "expiresAt": "2026-12-03 23:59:00",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6aff32359a14c.jpg",
+      "publishedAt": "2026-11-19 12:30:29",
+      "expiresAt": "2026-12-04 23:59:00",
       "tags": [
         "gamerpower",
-        "PC, Epic Games Store"
-      ]
-    },
-    {
-      "id": "3856",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/firestone-free-100-welcome-gift",
-      "title": "Firestone: Free $100 Welcome Gift",
-      "summary": "Log in to Firestone via Epic Games Store between November 26 and December 3 to claim your gift bundle. Each bundle unlocks 200 gems, 35 game tokens, 50 scrolls, 10 common chests and much more!",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b08579a35b70.jpg",
-      "publishedAt": "2026-11-26 11:00:26",
-      "expiresAt": "2026-12-03 23:59:00",
-      "tags": [
-        "gamerpower",
-        "PC, Android, iOS, Epic Games Store"
+        "PC"
       ]
     },
     {
@@ -1038,114 +1146,6 @@
       "tags": [
         "gamerpower",
         "PC"
-      ]
-    },
-    {
-      "id": "3112",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/screenplay-ccg-box-office-bundle-key-giveaway",
-      "title": "ScreenPlay CCG: Box Office Bundle Key Giveaway",
-      "summary": "Score your free ScreenPlay CCG: Box Office Bundle Key and unlock free in-game items!",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/67dda98862fad.jpg",
-      "publishedAt": "2025-03-21 14:01:44",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC"
-      ]
-    },
-    {
-      "id": "3086",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/3on3-freestyle-beginner-s-starter-kit-steam-giveaway",
-      "title": "3on3 FreeStyle: Beginner's Starter Kit (Steam) Giveaway",
-      "summary": "Claim your 3on3 FreeStyle - Beginner's Starter Kit for free via Steam and get started with confidence! Each starter kit is packed with essential in-game items to boost your early progress!",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/67b5dc10c00d3.jpg",
-      "publishedAt": "2025-02-19 08:26:40",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC, Steam"
-      ]
-    },
-    {
-      "id": "2965",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway",
-      "title": "World of Tanks - Invite/Bonus Code Giveaway",
-      "summary": "Unlock free in-game rewards with your World of Tanks Invite or Bonus Code. Whether you're a new or existing player, you can claim your code today. Please note that the rewards will vary depending on y…",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/670e6cc612e0c.jpg",
-      "publishedAt": "2024-10-15 09:23:18",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC"
-      ]
-    },
-    {
-      "id": "2823",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway",
-      "title": "The Elder Scrolls Online: Experience Scroll Key Giveaway",
-      "summary": "Claim your free The Elder Scrolls Online: Experience Scroll Key and unlock a (3x) Grand Gold coast Experience Scroll. This scroll will give you 150% Experience Point bonus from all sources for 1 hour.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/660c622448a45.jpg",
-      "publishedAt": "2024-08-07 19:25:54",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One"
-      ]
-    },
-    {
-      "id": "2875",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway",
-      "title": "Homeworld 3 Emblem Key Giveaway",
-      "summary": "Are you playing Homeworld 3? Claim your free Alienware Emblem! Please note the base game Homeworld 3 is required to enjoy this add-on content.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/66705e4f5649b.jpg",
-      "publishedAt": "2024-06-17 12:03:27",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC"
-      ]
-    },
-    {
-      "id": "2871",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/the-elder-scrolls-online-pyromancer-s-quandary-emote-key-giveaway",
-      "title": "The Elder Scrolls Online: Pyromancer's Quandary Emote Key Giveaway",
-      "summary": "Are you playing The Elder Scrolls Online? Claim your free gift Key, unlock the Pyromancer's Quandary Emote and ignite the world!",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/66672d014b21f.jpg",
-      "publishedAt": "2024-06-10 12:42:41",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One"
       ]
     },
     {
@@ -2694,340 +2694,340 @@
       ]
     },
     {
-      "id": "h1xwxz38",
+      "id": "h1yw5dts",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103565-1",
-      "title": "【收】币安2美金，15口",
-      "summary": "币安2美金，15口",
+      "url": "https://www.nodeseek.com/post-1105772-1",
+      "title": "Alipay hk 组队薅羊毛 能付款的上车",
+      "summary": "加入我的隊伍，一起贏取USD10,000！https://t.tb.cn/_5mdEHP2vy9VMRPz6mGmsGX",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:33:08 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:59 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxycj",
+      "id": "h1yw5d33",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103564-1",
-      "title": "gpt6.2sol到底是个什么怪物",
-      "summary": "干活永远只干一点，同样的提示词gemini往往能做的更多，gpt就只干那么一丢丢。说他没干错吧，确实没干错，但是每次干完那一点点点活还要来个免责声明真的是难绷，过度防御有哪怕一点改善吗？提示词写了一大堆一点屁用没有，单纯就是砍了思考量带来的问题，上一代6.1sol都没那么离谱。不过他不嫌我穷，我也就抱怨一下了，该用",
+      "url": "https://www.nodeseek.com/post-1105771-1",
+      "title": "【收】50收可开阿里云国际抢占式CDT",
+      "summary": "RT",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:55 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxxlu",
+      "id": "h1yw5cce",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103563-1",
-      "title": "mac有啥网游好玩的吗？",
-      "summary": "coding累了想玩点游戏。",
+      "url": "https://www.nodeseek.com/post-1105770-1",
+      "title": "香港支付宝 esim羊毛速薅",
+      "summary": "香港支付宝旅行+这里是上海esim1折优惠30day/10g也可以看下我们家的80g40gesimhttps://simpanda.cc/",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:43 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:16 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxwv5",
+      "id": "h1yw4w14",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103562-1",
-      "title": "出 euserv 免费小鸡 20 元",
-      "summary": "出euserv免费小鸡20元seek.li邮箱推或者该邮件刚才发错版块了",
+      "url": "https://www.nodeseek.com/post-1105769-1",
+      "title": "[NQ] LowEndRack ATT 家宽 月付 $9.9 测试留档",
+      "summary": "IPv4########################################################################[1mIP质量体检报告：[36m68.77.*.*[0m[4mhttps://github.com/xykt/IPQuality[0mbash<(curl-s",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:41 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxw4g",
+      "id": "h1yw4vaf",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103561-1",
-      "title": "traffmonetizer 登录不了了？",
-      "summary": "总是显示验证图片错误invalidcaptcha但是很确定图片选的是正确的而且选了很多次",
+      "url": "https://www.nodeseek.com/post-1105768-1",
+      "title": "【剩余15+溢价100 口令出】netcup 老1o",
+      "summary": "附：转移接收流程Netcup的VPS支持直接在CCP面板（CustomerControlPanel）通过转移码（Push/所有权变更）自助过户，全程免费且通常几分钟内即可完成。1.转出方操作（生成转移码）登录Netcup的CCP面板（customercontrolpanel.de）。在左侧菜单点击Products，",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:28 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:00:40 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxvdr",
+      "id": "h1yw4ujq",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103560-1",
-      "title": "20包push出Sakura LAX 1.4刀月付",
-      "summary": "rt13号到期，流量5T",
+      "url": "https://www.nodeseek.com/post-1105767-1",
+      "title": "现在cc (cloudcone) 哪个ip段比较好用？",
+      "summary": "1、解锁（它家多数IP段解锁都还可以吧）2、地区（好像X如果判定AU不能看NSFW）3、延迟是不是都差不多？还有别的差异吗？",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:19 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:59:43 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxf2h",
+      "id": "h1yw4tt1",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103559-1",
-      "title": "【紧急替补】既然极搜提前退休，只好派快搜顶班了",
-      "summary": "沉痛悼念极搜光荣退休为了防止各位MJJ陷入“有资源却搜不到”的赛博焦虑，特此空降替补选手——快搜传送门在此：https://t.me/kuai?start=a_47N84XV",
+      "url": "https://www.nodeseek.com/post-1105766-1",
+      "title": "Gemini Neon 还有刚上线的时候的水平吗",
+      "summary": "在刚出Neon的时候用了两天，感觉挺好用的现在我看Google大范围清退和封杀，我看也有说降智的问题现在的Neon还有刚出的时候的水平吗？",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:17 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:58:38 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxebs",
+      "id": "h1yw4t2c",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103558-1",
-      "title": "教育版怎么看额度",
+      "url": "https://www.nodeseek.com/post-1105765-1",
+      "title": "摆摊出鸡，Cloudnium西雅图$0.79/月，Shandun NTT $3/月",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:56 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:58:37 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxdl3",
+      "id": "h1yw4sbn",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103557-1",
-      "title": "哈基米开原价土区兄弟还好吗?",
-      "summary": "那种Seaallplan的不算.就是真原价那种.20x8999TL和5x4749TL那种.都活着吗?",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:40 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwxcue",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103556-1",
-      "title": "eukvps 充5块钱居然要收1.59的手续费？",
+      "url": "https://www.nodeseek.com/post-1105764-1",
+      "title": "没事干，视奸一下邻居",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:33 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:57:48 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxc3p",
+      "id": "h1yw4rky",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103555-1",
-      "title": "喜报！我的土区 5X续费成功 了",
+      "url": "https://www.nodeseek.com/post-1105763-1",
+      "title": "[出u]币安内出u 145U 6.66",
+      "summary": "rt，交易过的可以先u否则只支持先款（可以看之前交易流水）出于交易安全考虑请带上你的币安ID和币安昵称请带上你的币安ID和币安昵称中介自理",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:57:33 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4qu9",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105762-1",
+      "title": "青岛出入口局最新消息",
+      "summary": "青岛联通副总经理褚志伟做客民生在线：青岛国际通信业务出入口局完成初验",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:56:58 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4q3k",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105761-1",
+      "title": "gemini学生认证怎么过啊",
+      "summary": "我们无法继续您的验证请检查您的信息是否正确，以及您并未使用VPN或其他隐私软件。如果您认为自己符合条件，请查看我们的帮助中心或联系SheerID支持团队",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:55:28 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4pcv",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105760-1",
+      "title": "外贸建站面向俄国和欧洲客户，有没有VPS推荐的。",
+      "summary": "谢谢各位佬",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:54:28 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw491l",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105759-1",
+      "title": "出 DartNode VDS 1C 9950X 6G 62G 49$/年",
+      "summary": "NQ总价300",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:53:42 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw48aw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105758-1",
+      "title": "求一个好看的订阅客户面板",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:25 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:53:16 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxbd0",
+      "id": "h1yw47k7",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103554-1",
-      "title": "为什么我Pro套餐总是卡正在思考，你们有这种情况吗？",
-      "summary": "是区域性的还是啥？我是30号那天崩了，昨天蹬了一天完整的，昨晚到今天又崩了",
+      "url": "https://www.nodeseek.com/post-1105757-1",
+      "title": "有什么好用的skill管理工具吗",
+      "summary": "能知道电脑上装了哪些skill可以在线安装管理ps:开源的",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:17 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:52:55 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxamb",
+      "id": "h1yw46ti",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103553-1",
-      "title": "土耳其的正价多少钱？gemini20",
-      "summary": "x20的",
+      "url": "https://www.nodeseek.com/post-1105756-1",
+      "title": "[TQ] Datawave LAX BF-A 浅测一波",
+      "summary": "IPv4回程IPv4大包回程IPv6回程UDP回程单线程测速报告链接：https://tcpquality.ibsgss.uk/r/f7Cuw2sk0V价格方面368/年666G双向流量流量单价比AKKO的299/年500G双向要便宜一点线路没得说三网各自优化很顶尖稍微做一下优化iperf3能跑满0重传speedt",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:07 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:52:46 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwx9vm",
+      "id": "h1yw462t",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103552-1",
-      "title": "【收】来玩了，收个lowendrack玩玩",
-      "summary": "有没有要出的",
+      "url": "https://www.nodeseek.com/post-1105755-1",
+      "title": "蹲一位好心人小豆邀请码",
+      "summary": "求小豆邀请码，有的大佬私一个呀！祝大家身体健康！财运亨通！",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:00 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:51:59 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwx94x",
+      "id": "h1yw45c4",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103551-1",
-      "title": "收固态m.2和内存条",
-      "summary": "RT虽然知道贵但是不得不的要买",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:30:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwx8e8",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103550-1",
-      "title": "dot的ip这么纯净我是没想到",
+      "url": "https://www.nodeseek.com/post-1105754-1",
+      "title": "［出］polocloud的台湾动态hinet",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:29:32 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:51:19 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwws2y",
+      "id": "h1yw44lf",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103549-1",
-      "title": "请问腾讯轻量云买国外的积累年限么？",
-      "summary": "买了3年的国内轻量积累年限，想问问国外的是不是也能积累？5年可以轻友1折？",
+      "url": "https://www.nodeseek.com/post-1105753-1",
+      "title": "黑五抢到一台派大星 需要 NodeSeek 账号关联",
+      "summary": "PanstarCloud·PS-UF8VU3QE看到的默认请划走抱歉",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:51 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwrc9",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103548-1",
-      "title": "【出】9.9出 cloudnium lax 0.79刀",
-      "summary": "rtns邮箱转",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:43 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwqlk",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103547-1",
-      "title": "【车找人】gemini 美区正价20x 四人车",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:23 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwpuv",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103546-1",
-      "title": "谷歌掉了",
-      "summary": "20x没了，你们的好吗",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:09 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:50:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
@@ -3036,16 +3036,16 @@
   ],
   "newItems": [
     {
-      "id": "3896600",
+      "id": "844890",
       "source": "steam",
       "sourceName": "Steam",
-      "url": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/",
-      "title": "Edge of Memories - Legacy Costume Pack",
+      "url": "https://store.steampowered.com/app/844890/战舰世界入门包石锤号/",
+      "title": "《战舰世界》—入门包：石锤号",
       "summary": "Steam 限时免费（100% off）",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/header.jpg",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/header.jpg",
       "publishedAt": null,
       "expiresAt": null,
       "tags": [
@@ -3054,396 +3054,466 @@
       ]
     },
     {
-      "id": "3866",
+      "id": "3872",
       "source": "gamerpower",
       "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-      "title": "Overclocked: A History of Violence (GOG) Giveaway",
-      "summary": "Claim Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+      "url": "https://www.gamerpower.com/open/dunk-playtest-steam-key-giveaway",
+      "title": "DUNK Playtest Steam Key Giveaway",
+      "summary": "Claim free DUNK Closed Playtest Steam Key and join the playtest until December 6.",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-      "publishedAt": "2026-12-02 09:06:34",
-      "expiresAt": "2026-12-05 23:59:00",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b11d0c39fa77.jpg",
+      "publishedAt": "2026-12-03 15:27:47",
+      "expiresAt": "2026-12-06 23:59:00",
       "tags": [
         "gamerpower",
-        "PC, GOG, DRM-Free"
+        "PC, Steam"
       ]
     },
     {
-      "id": "~recursive/flint-latest:free",
-      "source": "openrouter-free",
-      "sourceName": "OpenRouter",
-      "url": "https://openrouter.ai/models/~recursive/flint-latest:free",
-      "title": "免费模型：Recursive: Flint Latest (free)",
-      "summary": "This model always redirects to the latest model in the Flint family.",
+      "id": "1294",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/die-young",
+      "title": "Die Young (IndieGala) Giveaway",
+      "summary": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
       "kind": "freebie",
-      "category": "ai",
+      "category": "game",
       "obtain": "free",
-      "imageUrl": null,
-      "publishedAt": null,
+      "imageUrl": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "publishedAt": "2026-12-03 13:09:24",
       "expiresAt": null,
       "tags": [
-        "ai",
-        "免费模型",
-        "262144"
+        "gamerpower",
+        "PC, DRM-Free"
       ]
     },
     {
-      "id": "recursive/flint-v1.1:free",
-      "source": "openrouter-free",
-      "sourceName": "OpenRouter",
-      "url": "https://openrouter.ai/models/recursive/flint-v1.1:free",
-      "title": "免费模型：Recursive: Flint 1.1 (free)",
-      "summary": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and…",
+      "id": "3871",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/world-of-warships-holiday-pack-giveaway",
+      "title": "World of Warships: Holiday Pack Giveaway",
+      "summary": "Celebrate the holiday season with a free Tier IX warship of your choice, a bonus bundle and more! Pick one of five powerful Tier IX warships in World of Warships until December 31 and keep it forever.…",
       "kind": "freebie",
-      "category": "ai",
+      "category": "game",
       "obtain": "free",
-      "imageUrl": null,
-      "publishedAt": null,
-      "expiresAt": null,
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119aa3241db.jpg",
+      "publishedAt": "2026-12-03 11:36:51",
+      "expiresAt": "2026-12-31 23:59:00",
       "tags": [
-        "ai",
-        "免费模型",
-        "262144"
+        "gamerpower",
+        "PC"
       ]
     },
     {
-      "id": "h1xwxz38",
+      "id": "3869",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "summary": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
+      "publishedAt": "2026-12-03 11:00:16",
+      "expiresAt": "2026-12-10 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3825",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "summary": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+      "publishedAt": "2026-12-03 08:42:48",
+      "expiresAt": "2026-12-07 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3868",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/3on3-freestyle-10th-anniversary-memory-pack-steam-giveaway",
+      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
+      "summary": "Score 3on3 FreeStyle - 10th Anniversary Memory Pack (DLC) for free on Steam and unlock cool gear! Please note the base game 3on3 FreeStyle: Rebound (free-to-play) is required to enjoy this DLC content…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
+      "publishedAt": "2026-12-03 08:41:48",
+      "expiresAt": "2026-12-29 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3867",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/edge-of-memories-legacy-costume-pack-steam-giveaway",
+      "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
+      "summary": "Claim Edge of Memories - Legacy Costume Pack (DLC) for free on Steam and unlock cool outfits! Please note the base game is required to enjoy this DLC content.",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b116e6f89427.jpg",
+      "publishedAt": "2026-12-03 08:28:15",
+      "expiresAt": "2026-12-17 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "h1yw5dts",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103565-1",
-      "title": "【收】币安2美金，15口",
-      "summary": "币安2美金，15口",
+      "url": "https://www.nodeseek.com/post-1105772-1",
+      "title": "Alipay hk 组队薅羊毛 能付款的上车",
+      "summary": "加入我的隊伍，一起贏取USD10,000！https://t.tb.cn/_5mdEHP2vy9VMRPz6mGmsGX",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:33:08 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:59 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxycj",
+      "id": "h1yw5d33",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103564-1",
-      "title": "gpt6.2sol到底是个什么怪物",
-      "summary": "干活永远只干一点，同样的提示词gemini往往能做的更多，gpt就只干那么一丢丢。说他没干错吧，确实没干错，但是每次干完那一点点点活还要来个免责声明真的是难绷，过度防御有哪怕一点改善吗？提示词写了一大堆一点屁用没有，单纯就是砍了思考量带来的问题，上一代6.1sol都没那么离谱。不过他不嫌我穷，我也就抱怨一下了，该用",
+      "url": "https://www.nodeseek.com/post-1105771-1",
+      "title": "【收】50收可开阿里云国际抢占式CDT",
+      "summary": "RT",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:55 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxxlu",
+      "id": "h1yw5cce",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103563-1",
-      "title": "mac有啥网游好玩的吗？",
-      "summary": "coding累了想玩点游戏。",
+      "url": "https://www.nodeseek.com/post-1105770-1",
+      "title": "香港支付宝 esim羊毛速薅",
+      "summary": "香港支付宝旅行+这里是上海esim1折优惠30day/10g也可以看下我们家的80g40gesimhttps://simpanda.cc/",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:43 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:16 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxwv5",
+      "id": "h1yw4w14",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103562-1",
-      "title": "出 euserv 免费小鸡 20 元",
-      "summary": "出euserv免费小鸡20元seek.li邮箱推或者该邮件刚才发错版块了",
+      "url": "https://www.nodeseek.com/post-1105769-1",
+      "title": "[NQ] LowEndRack ATT 家宽 月付 $9.9 测试留档",
+      "summary": "IPv4########################################################################[1mIP质量体检报告：[36m68.77.*.*[0m[4mhttps://github.com/xykt/IPQuality[0mbash<(curl-s",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:41 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:01:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxw4g",
+      "id": "h1yw4vaf",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103561-1",
-      "title": "traffmonetizer 登录不了了？",
-      "summary": "总是显示验证图片错误invalidcaptcha但是很确定图片选的是正确的而且选了很多次",
+      "url": "https://www.nodeseek.com/post-1105768-1",
+      "title": "【剩余15+溢价100 口令出】netcup 老1o",
+      "summary": "附：转移接收流程Netcup的VPS支持直接在CCP面板（CustomerControlPanel）通过转移码（Push/所有权变更）自助过户，全程免费且通常几分钟内即可完成。1.转出方操作（生成转移码）登录Netcup的CCP面板（customercontrolpanel.de）。在左侧菜单点击Products，",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:28 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 07:00:40 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxvdr",
+      "id": "h1yw4ujq",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103560-1",
-      "title": "20包push出Sakura LAX 1.4刀月付",
-      "summary": "rt13号到期，流量5T",
+      "url": "https://www.nodeseek.com/post-1105767-1",
+      "title": "现在cc (cloudcone) 哪个ip段比较好用？",
+      "summary": "1、解锁（它家多数IP段解锁都还可以吧）2、地区（好像X如果判定AU不能看NSFW）3、延迟是不是都差不多？还有别的差异吗？",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:19 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:59:43 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxf2h",
+      "id": "h1yw4tt1",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103559-1",
-      "title": "【紧急替补】既然极搜提前退休，只好派快搜顶班了",
-      "summary": "沉痛悼念极搜光荣退休为了防止各位MJJ陷入“有资源却搜不到”的赛博焦虑，特此空降替补选手——快搜传送门在此：https://t.me/kuai?start=a_47N84XV",
+      "url": "https://www.nodeseek.com/post-1105766-1",
+      "title": "Gemini Neon 还有刚上线的时候的水平吗",
+      "summary": "在刚出Neon的时候用了两天，感觉挺好用的现在我看Google大范围清退和封杀，我看也有说降智的问题现在的Neon还有刚出的时候的水平吗？",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:32:17 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:58:38 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxebs",
+      "id": "h1yw4t2c",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103558-1",
-      "title": "教育版怎么看额度",
+      "url": "https://www.nodeseek.com/post-1105765-1",
+      "title": "摆摊出鸡，Cloudnium西雅图$0.79/月，Shandun NTT $3/月",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:56 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:58:37 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxdl3",
+      "id": "h1yw4sbn",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103557-1",
-      "title": "哈基米开原价土区兄弟还好吗?",
-      "summary": "那种Seaallplan的不算.就是真原价那种.20x8999TL和5x4749TL那种.都活着吗?",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:40 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwxcue",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103556-1",
-      "title": "eukvps 充5块钱居然要收1.59的手续费？",
+      "url": "https://www.nodeseek.com/post-1105764-1",
+      "title": "没事干，视奸一下邻居",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:33 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:57:48 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxc3p",
+      "id": "h1yw4rky",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103555-1",
-      "title": "喜报！我的土区 5X续费成功 了",
+      "url": "https://www.nodeseek.com/post-1105763-1",
+      "title": "[出u]币安内出u 145U 6.66",
+      "summary": "rt，交易过的可以先u否则只支持先款（可以看之前交易流水）出于交易安全考虑请带上你的币安ID和币安昵称请带上你的币安ID和币安昵称中介自理",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:57:33 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4qu9",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105762-1",
+      "title": "青岛出入口局最新消息",
+      "summary": "青岛联通副总经理褚志伟做客民生在线：青岛国际通信业务出入口局完成初验",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:56:58 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4q3k",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105761-1",
+      "title": "gemini学生认证怎么过啊",
+      "summary": "我们无法继续您的验证请检查您的信息是否正确，以及您并未使用VPN或其他隐私软件。如果您认为自己符合条件，请查看我们的帮助中心或联系SheerID支持团队",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:55:28 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw4pcv",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105760-1",
+      "title": "外贸建站面向俄国和欧洲客户，有没有VPS推荐的。",
+      "summary": "谢谢各位佬",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:54:28 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw491l",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105759-1",
+      "title": "出 DartNode VDS 1C 9950X 6G 62G 49$/年",
+      "summary": "NQ总价300",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 04 Dec 2026 06:53:42 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h1yw48aw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1105758-1",
+      "title": "求一个好看的订阅客户面板",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:25 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:53:16 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxbd0",
+      "id": "h1yw47k7",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103554-1",
-      "title": "为什么我Pro套餐总是卡正在思考，你们有这种情况吗？",
-      "summary": "是区域性的还是啥？我是30号那天崩了，昨天蹬了一天完整的，昨晚到今天又崩了",
+      "url": "https://www.nodeseek.com/post-1105757-1",
+      "title": "有什么好用的skill管理工具吗",
+      "summary": "能知道电脑上装了哪些skill可以在线安装管理ps:开源的",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:17 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:52:55 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwxamb",
+      "id": "h1yw46ti",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103553-1",
-      "title": "土耳其的正价多少钱？gemini20",
-      "summary": "x20的",
+      "url": "https://www.nodeseek.com/post-1105756-1",
+      "title": "[TQ] Datawave LAX BF-A 浅测一波",
+      "summary": "IPv4回程IPv4大包回程IPv6回程UDP回程单线程测速报告链接：https://tcpquality.ibsgss.uk/r/f7Cuw2sk0V价格方面368/年666G双向流量流量单价比AKKO的299/年500G双向要便宜一点线路没得说三网各自优化很顶尖稍微做一下优化iperf3能跑满0重传speedt",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:07 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:52:46 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwx9vm",
+      "id": "h1yw462t",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103552-1",
-      "title": "【收】来玩了，收个lowendrack玩玩",
-      "summary": "有没有要出的",
+      "url": "https://www.nodeseek.com/post-1105755-1",
+      "title": "蹲一位好心人小豆邀请码",
+      "summary": "求小豆邀请码，有的大佬私一个呀！祝大家身体健康！财运亨通！",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:31:00 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:51:59 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwx94x",
+      "id": "h1yw45c4",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103551-1",
-      "title": "收固态m.2和内存条",
-      "summary": "RT虽然知道贵但是不得不的要买",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:30:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwx8e8",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103550-1",
-      "title": "dot的ip这么纯净我是没想到",
+      "url": "https://www.nodeseek.com/post-1105754-1",
+      "title": "［出］polocloud的台湾动态hinet",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:29:32 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:51:19 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h1xwws2y",
+      "id": "h1yw44lf",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103549-1",
-      "title": "请问腾讯轻量云买国外的积累年限么？",
-      "summary": "买了3年的国内轻量积累年限，想问问国外的是不是也能积累？5年可以轻友1折？",
+      "url": "https://www.nodeseek.com/post-1105753-1",
+      "title": "黑五抢到一台派大星 需要 NodeSeek 账号关联",
+      "summary": "PanstarCloud·PS-UF8VU3QE看到的默认请划走抱歉",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:51 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwrc9",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103548-1",
-      "title": "【出】9.9出 cloudnium lax 0.79刀",
-      "summary": "rtns邮箱转",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:43 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwqlk",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103547-1",
-      "title": "【车找人】gemini 美区正价20x 四人车",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:23 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h1xwwpuv",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1103546-1",
-      "title": "谷歌掉了",
-      "summary": "20x没了，你们的好吗",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Thu, 03 Dec 2026 09:28:09 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 06:50:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
