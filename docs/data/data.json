@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T14:43:36.953Z",
-  "startedAt": "2026-12-17T14:43:34.881Z",
-  "total": 168,
-  "newCount": 20,
+  "generatedAt": "2026-12-17T20:06:51.732Z",
+  "startedAt": "2026-12-17T20:06:50.213Z",
+  "total": 171,
+  "newCount": 27,
   "stats": {
     "epic": 0,
-    "steam": 1,
+    "steam": 4,
     "gamerpower": 60,
     "github-free-for-dev": 60,
     "v2ex-free": 10,
@@ -14,6 +14,24 @@
   },
   "failed": [],
   "items": [
+    {
+      "id": "24010",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/24010/Train_Simulator_Classic/",
+      "title": "Train Simulator Classic",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
     {
       "id": "844890",
       "source": "steam",
@@ -30,6 +48,114 @@
       "tags": [
         "steam",
         "限时免费"
+      ]
+    },
+    {
+      "id": "4680240",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/",
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
+    {
+      "id": "222621",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/222621/The_Holiday_Express/",
+      "title": "The Holiday Express",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
+    {
+      "id": "3892",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
+      "title": "Train Sim World 7: Metrolink Holiday Train Pack (Steam) Giveaway",
+      "summary": "All aboard the holiday express, Southern California style! The Metrolink Holiday Train Pack (DLC) for Train Sim World 7 is free to keep on Steam until January 4, 2027, as part of Dovetail's holiday gi…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2430b10066f.jpg",
+      "publishedAt": "2026-12-17 13:57:53",
+      "expiresAt": "2027-01-04 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3891",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
+      "title": "Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway",
+      "summary": "All aboard the tiny Christmas train! Train Simulator Classic - The Holiday Express (DLC) is free to keep on Steam until January 4, 2027, and the base game is not required to play this game. Drive the …",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b242e656655f.jpg",
+      "publishedAt": "2026-12-17 13:51:53",
+      "expiresAt": "2027-01-04 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3890",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
+      "title": "Epic Extras (Epic Games) Giveaway",
+      "summary": "Epic is handing out holiday loot. The Epic Extras Giveaway is free until January 7, 2027 on the Epic Games Store, with 15 free add-ons to claim, including one month of Discord Nitro, the Snug Sundae o…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg",
+      "publishedAt": "2026-12-17 13:08:57",
+      "expiresAt": "2027-01-07 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3888",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+      "title": "My Time at Sandrock (Epic Games) Giveaway",
+      "summary": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sand…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
+      "publishedAt": "2026-12-17 11:06:42",
+      "expiresAt": "2026-12-18 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
       ]
     },
     {
@@ -84,24 +210,6 @@
       "tags": [
         "gamerpower",
         "PC, Itch.io, DRM-Free"
-      ]
-    },
-    {
-      "id": "3879",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-      "summary": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss …",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-      "publishedAt": "2026-12-10 11:04:49",
-      "expiresAt": "2026-12-17 23:59:00",
-      "tags": [
-        "gamerpower",
-        "PC, Epic Games Store"
       ]
     },
     {
@@ -207,24 +315,6 @@
       "imageUrl": "https://www.gamerpower.com/offers/1b/6b11719c6b265.jpg",
       "publishedAt": "2026-12-03 08:41:48",
       "expiresAt": "2026-12-29 23:59:00",
-      "tags": [
-        "gamerpower",
-        "PC, Steam"
-      ]
-    },
-    {
-      "id": "3867",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/edge-of-memories-legacy-costume-pack-steam-giveaway",
-      "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
-      "summary": "Claim Edge of Memories - Legacy Costume Pack (DLC) for free on Steam and unlock cool outfits! Please note the base game is required to enjoy this DLC content.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b116e6f89427.jpg",
-      "publishedAt": "2026-12-03 08:28:15",
-      "expiresAt": "2026-12-17 23:59:00",
       "tags": [
         "gamerpower",
         "PC, Steam"
@@ -1070,42 +1160,6 @@
       "obtain": "free",
       "imageUrl": "https://www.gamerpower.com/offers/1b/670e6cc612e0c.jpg",
       "publishedAt": "2024-10-15 09:23:18",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC"
-      ]
-    },
-    {
-      "id": "2823",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/the-elder-scrolls-online-experience-scroll-key-giveaway",
-      "title": "The Elder Scrolls Online: Experience Scroll Key Giveaway",
-      "summary": "Claim your free The Elder Scrolls Online: Experience Scroll Key and unlock a (3x) Grand Gold coast Experience Scroll. This scroll will give you 150% Experience Point bonus from all sources for 1 hour.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/660c622448a45.jpg",
-      "publishedAt": "2024-08-07 19:25:54",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One"
-      ]
-    },
-    {
-      "id": "2875",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/homeworld-3-emblem-key-giveaway",
-      "title": "Homeworld 3 Emblem Key Giveaway",
-      "summary": "Are you playing Homeworld 3? Claim your free Alienware Emblem! Please note the base game Homeworld 3 is required to enjoy this add-on content.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/66705e4f5649b.jpg",
-      "publishedAt": "2024-06-17 12:03:27",
       "expiresAt": null,
       "tags": [
         "gamerpower",
@@ -2696,340 +2750,340 @@
       ]
     },
     {
-      "id": "h18rl42k",
+      "id": "h18tpspz",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137283-1",
-      "title": "codex网页版和app智商一样吗",
-      "summary": "rt",
+      "url": "https://www.nodeseek.com/post-1137646-1",
+      "title": "看完卢特尼克 有经验的人答的是不一样",
+      "summary": "回答问题就更敢于即使对方再说话也要把自己的话说完",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:43:18 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 20:04:33 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl3bv",
+      "id": "h18tprza",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137282-1",
-      "title": "香港各种家宽都有什么区别？",
-      "summary": "比如HKT，iCable，HGC，HKBN，CMHK等，应该怎么选？有没有哪里有详细介绍？HKT好像最多，但感觉不好用",
+      "url": "https://www.nodeseek.com/post-1137645-1",
+      "title": "还有朝鲜ip/vps吗",
+      "summary": "如题",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:35 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 20:02:09 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl2l6",
+      "id": "h18tpr8l",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137281-1",
-      "title": "【求助】想问问有没有国内服务器适合建站的？",
-      "summary": "想弄个个人的网站，里面方便记录一些数据和一些个人技术帖子记录等等。现在有用自己买的美西vps建了网站，很轻量，自己用的，但添加一些记录总要响应一段时间（5-6秒），网络问题可能比较大。想问问论坛大佬们有什么好的国内服务器，磁盘有个20G以上就够了。",
+      "url": "https://www.nodeseek.com/post-1137644-1",
+      "title": "阿里云CDT/ECS 5年非抢占式实例实测280.12购买成功",
+      "summary": "这个要新人才是这个价格，实测原来注销过的也算。对比了好几个老哥的建议，也喊ai分析了一下最后还是走的这个老哥的教程，推荐之下这个是最实用的。https://www.nodeseek.com/post-995502-1",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:26 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:56:12 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl1uh",
+      "id": "h18tppr7",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137280-1",
-      "title": "圣诞到底还有那个商家值得期待",
-      "summary": "本来期待DMIT和bero的，现在大妈说不出美西特价了，还有其他什么不错的商家搞圣诞活动吗？",
+      "url": "https://www.nodeseek.com/post-1137642-1",
+      "title": "为什么现在还没有重新开发操作系统的项目",
+      "summary": "Windows简直就是屎山+屎山，日常卡，资源占用高，臃肿，mac又封闭现在ai这么牛逼了，怎么就没有人出来干一个好用的系统而且适配软件这种也完全不是问题了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:13 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:52:25 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rklj7",
+      "id": "h18tpp0i",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137279-1",
-      "title": "我看美区的学生不是12个月免费吗？为什么大家都弄日区",
-      "summary": "RT，有什么不一样吗",
+      "url": "https://www.nodeseek.com/post-1137641-1",
+      "title": "阿里云CDT",
+      "summary": "多久可以看到扣费记录啊",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:50 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:50:34 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkksi",
+      "id": "h18tpo9t",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137278-1",
-      "title": "雷云 灵车积分免费送玩具鸡",
-      "summary": "https://www.thundervps.cloud/register?ref=76AC4V4P邀请奖励：好友通过您的链接/邀请码注册并完成Telegram绑定后，您可获得+50积分。新人Telegram奖励：受邀好友首次绑定Telegram后，好友本人也可同步获得+50积分。反作弊机制：为保证活动公平，被邀请",
+      "url": "https://www.nodeseek.com/post-1137640-1",
+      "title": "【NQ】测试一下impart抽奖奖品highendnetwork hinet",
+      "summary": "highendnetwork官网：https://billing.highendnetwork.comimpart群组：https://t.me/Impart_Chat可以关注一下",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:41 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:49:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkk1t",
+      "id": "h18tp7yj",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137277-1",
-      "title": "【TQ】Rak CN2暗改联通路由为4837后留档",
-      "summary": "暗改云IPv4回程IPv4大包回程UDP回程国际互联报告链接：https://tcpquality.ibsgss.uk/r/fgGZkfZm4H",
+      "url": "https://www.nodeseek.com/post-1137639-1",
+      "title": "jio或免费学生已无法调用aistudio里的4n",
+      "summary": "刚刚得知噩耗，目前应该只有APP端的可以用了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:08 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:46:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkjb4",
+      "id": "h18tp77u",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137276-1",
-      "title": "各位哥哥有什么推荐VPS的么，8c8g或者4c8g的，年付200多以内的，有没有ipv4无所谓，线路多快慢无所谓。",
-      "summary": "各位哥哥有什么推荐VPS的么，8c8g或者4c8g的，年付200多以内的，有没有ipv4无所谓，线路多快慢无所谓。",
+      "url": "https://www.nodeseek.com/post-1137638-1",
+      "title": "［慢收］vps.taxi 东京 $10/年、三刀月付，洛杉矶 $10/年、三刀",
+      "summary": "收东京SoftBank$10/年、三刀月付，洛杉矶LA$10/年、三刀。带价私信，剩余价值+溢价带价来，走中介我付费，IP不送中。",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:06 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:45:43 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkikf",
+      "id": "h18tp6h5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137275-1",
-      "title": "[NQ]Bage SGS 新加坡原生IP留档 月付3.99 USD",
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m85.149.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+      "url": "https://www.nodeseek.com/post-1137637-1",
+      "title": "Gmail，没法注册了。",
+      "summary": "前置：目前是ios登录了7个号。全部自己注册。近一个月注册了3个号，感觉设备风控了，有这个可能吗？前面的号都没问题，全部可以跳过手机，第7个号，注册完后电脑登录必须接码了，用老婆手机号过了。自己的已经提示上限。然后准备注册第8个，今天注册必须填手机号，住宅ip，机场ip都换过了，没用。像这种设备被风控，等时间能自动",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:01 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:41:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkhtq",
+      "id": "h18tp5qg",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137274-1",
-      "title": "【出】绿云 JP 东京 IIJ 2222 三年付 内存+流量双翻倍（2C4G/1.5T）29年4月到期 包Push",
+      "url": "https://www.nodeseek.com/post-1137636-1",
+      "title": "冷的连输入法都抖起来了.",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:39:59 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:36:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkh31",
+      "id": "h18tp4zr",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137273-1",
-      "title": "收张Tmobile 0刀实体卡",
-      "summary": "如题季付就好了1k以上不谈",
+      "url": "https://www.nodeseek.com/post-1137635-1",
+      "title": "谷歌又在灰测新模型了",
+      "summary": "今天看Token消耗列表突然发现的antigravity-model-1535",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:38:45 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:32:00 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkgcc",
+      "id": "h18tp492",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137272-1",
-      "title": "注册谷歌账号",
-      "summary": "想注册一个新谷歌号，现在注册谷歌账号都要认证手机了吗？在gmail和youtube里注册都要验证手机。谷歌商店验证提示错误，扫码短信又发不出去。",
+      "url": "https://www.nodeseek.com/post-1137634-1",
+      "title": "活动领115靓号最多可领取80TB",
+      "summary": "限时活动https://hotclaw.site口令：11588880T永久空间的账号价格童叟无欺，欢迎选购",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:38:07 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:25:28 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkfln",
+      "id": "h18tp3id",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137271-1",
-      "title": "【TQ】DMIT-LAX-Pro-1h2g-20G-1T@1G 11.9/m退款前留档",
-      "summary": "摸完了这波正价，索然无味，感觉并不构成和Megabox的容错备胎，准备三天内退款感谢大妈友好机制让我MJJIPv4回程IPv4大包回程UDP回程国际互联报告链接：https://tcpquality.ibsgss.uk/r/eOI5jFPZd6",
+      "url": "https://www.nodeseek.com/post-1137633-1",
+      "title": "typora的beta版本好难用啊",
+      "summary": "加了一堆莫名其妙的功能好多bug好累赘想要回退回去了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:37:49 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:24:12 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkeuy",
+      "id": "h18tp1aa",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137270-1",
-      "title": "剩余五折速出isif-cm特价鸡",
-      "summary": "G口，月4Tb流量hk&&jp双区域NS邮箱交易",
+      "url": "https://www.nodeseek.com/post-1137630-1",
+      "title": "【收】在线收一个DMIT LAX.AS3.Pro.TINY 在线秒回不墨迹",
+      "summary": "收一个DMITLAX.AS3.Pro.TINY在线秒回不墨迹",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:37:40 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:12:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjyjo",
+      "id": "h18tok8b",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137269-1",
-      "title": "【出】VMISS TRI BASIC 68段 4.5cad月付",
-      "summary": "谷歌没有送中，三网速度正常，可以看我以前的帖子溢价160包push可中介，买家出中介费，可直接转VPS剩余价值详情项目数值续费金额4.50CAD·月付汇率1CAD=4.643CNY交易日期2026-12-17到期日期2027-07-21剩余天数216天/30天(100.0%)剩余价值¥150.43≈32.40CAD",
+      "url": "https://www.nodeseek.com/post-1137628-1",
+      "title": "买域名在哪买啊",
+      "summary": "rt，最近想搞个年费便宜点的域名",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:55 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:09:01 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjxsz",
+      "id": "h18tojhm",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137268-1",
-      "title": "sub2api或cpa这类反代程序对部署的VPS有要求吗？",
-      "summary": "需要纯净的IP吗？另外chatgptteam反代不会封订阅吧？",
+      "url": "https://www.nodeseek.com/post-1137627-1",
+      "title": "今天刚学会抽鞭子大法，让ai教ai做事效率高多了。想知道还有什么我没有解锁的进阶技巧吗【可付费】",
+      "summary": "前阵子被gpt的又猪问题又多还嘴硬给气哭了，问我朋友怎么办，他推荐是叫一个ai来监工另一个ai。我试了下果然顺利多了，ai的提示词更省token效率也更高Ilikevibecoding。想知道还有什么技巧是我还没有领悟，但是很值得掌握的",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:19 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:07:31 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjx2a",
+      "id": "h18toiqx",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137267-1",
-      "title": "【出】今天搞了个大🐔🐔，切了一堆4c4g养马专用鸡，创始人价格7R/M一台，长期的～",
-      "summary": "RT下单AFF直达，立减5%：https://www.vpsnat.com/register?aff=AFF-228-XWHFUX7J下单无AFF直达，无优惠：https://www.vpsnat.com/instances/create?package=365&plan=418现在亏本，回本后涨价～人多会",
+      "url": "https://www.nodeseek.com/post-1137626-1",
+      "title": "好喜欢ac娘",
+      "summary": "很灵动",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:14 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:07:14 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjwbl",
+      "id": "h18toi08",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137266-1",
-      "title": "抽 v6vps HK 独立IPv4 中国优化 续费 $5.99/月 别炒了，白送！！MJJ我为人人 人人为我！",
-      "summary": "24小时后开奖！我出转移费用！开奖链接",
+      "url": "https://www.nodeseek.com/post-1137625-1",
+      "title": "gptk12",
+      "summary": "大家的子号活了多久",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:08 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:05:50 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjvkw",
+      "id": "h18toh9j",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137265-1",
-      "title": "圣诞节Gemini还会有活动吗",
-      "summary": "或者近期还有什么优惠套餐吗99刀能接受，但是黑五没有刷出来啊另外再问下各位大佬，支付的话必须要有visa或者万事达的信用卡吗，如果没有的话还有其他办法吗",
+      "url": "https://www.nodeseek.com/post-1137624-1",
+      "title": "Claude Ultra还有5h限制吗？",
+      "summary": "Max有5h可以理解，为什么ClaudeUltra还会有5h？而且觉得额度减少了很多，这是错觉吗？还是真减少额度了？一直用OpusMax另外CodexPro6.3AstraMax一天就用了60%+，是额度减少了还是我用多了？同样是200$，反而觉得AntigravityUltra20x更耐用，（本人一直用NeonE",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:34:51 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:03:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjuu7",
+      "id": "h18togiu",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137264-1",
-      "title": "[NQ] VMISS tri 晚高峰",
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.236.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+      "url": "https://www.nodeseek.com/post-1137623-1",
+      "title": "预出lowendrack 9.9刀/月",
+      "summary": "nq：https://report.check.place/ip/11DGQY7FO.svghttps://report.check.place/net/OELSQQKXQ.svg",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:34:51 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:03:34 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
@@ -3038,340 +3092,466 @@
   ],
   "newItems": [
     {
-      "id": "h18rl42k",
+      "id": "24010",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/24010/Train_Simulator_Classic/",
+      "title": "Train Simulator Classic",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
+    {
+      "id": "4680240",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/",
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
+    {
+      "id": "222621",
+      "source": "steam",
+      "sourceName": "Steam",
+      "url": "https://store.steampowered.com/app/222621/The_Holiday_Express/",
+      "title": "The Holiday Express",
+      "summary": "Steam 限时免费（100% off）",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg",
+      "publishedAt": null,
+      "expiresAt": null,
+      "tags": [
+        "steam",
+        "限时免费"
+      ]
+    },
+    {
+      "id": "3892",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
+      "title": "Train Sim World 7: Metrolink Holiday Train Pack (Steam) Giveaway",
+      "summary": "All aboard the holiday express, Southern California style! The Metrolink Holiday Train Pack (DLC) for Train Sim World 7 is free to keep on Steam until January 4, 2027, as part of Dovetail's holiday gi…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2430b10066f.jpg",
+      "publishedAt": "2026-12-17 13:57:53",
+      "expiresAt": "2027-01-04 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3891",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
+      "title": "Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway",
+      "summary": "All aboard the tiny Christmas train! Train Simulator Classic - The Holiday Express (DLC) is free to keep on Steam until January 4, 2027, and the base game is not required to play this game. Drive the …",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b242e656655f.jpg",
+      "publishedAt": "2026-12-17 13:51:53",
+      "expiresAt": "2027-01-04 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "3890",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
+      "title": "Epic Extras (Epic Games) Giveaway",
+      "summary": "Epic is handing out holiday loot. The Epic Extras Giveaway is free until January 7, 2027 on the Epic Games Store, with 15 free add-ons to claim, including one month of Discord Nitro, the Snug Sundae o…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/epicextras2026.jpg",
+      "publishedAt": "2026-12-17 13:08:57",
+      "expiresAt": "2027-01-07 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3888",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+      "title": "My Time at Sandrock (Epic Games) Giveaway",
+      "summary": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sand…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
+      "publishedAt": "2026-12-17 11:06:42",
+      "expiresAt": "2026-12-18 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "h18tpspz",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137283-1",
-      "title": "codex网页版和app智商一样吗",
-      "summary": "rt",
+      "url": "https://www.nodeseek.com/post-1137646-1",
+      "title": "看完卢特尼克 有经验的人答的是不一样",
+      "summary": "回答问题就更敢于即使对方再说话也要把自己的话说完",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:43:18 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 20:04:33 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl3bv",
+      "id": "h18tprza",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137282-1",
-      "title": "香港各种家宽都有什么区别？",
-      "summary": "比如HKT，iCable，HGC，HKBN，CMHK等，应该怎么选？有没有哪里有详细介绍？HKT好像最多，但感觉不好用",
+      "url": "https://www.nodeseek.com/post-1137645-1",
+      "title": "还有朝鲜ip/vps吗",
+      "summary": "如题",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:35 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 20:02:09 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl2l6",
+      "id": "h18tpr8l",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137281-1",
-      "title": "【求助】想问问有没有国内服务器适合建站的？",
-      "summary": "想弄个个人的网站，里面方便记录一些数据和一些个人技术帖子记录等等。现在有用自己买的美西vps建了网站，很轻量，自己用的，但添加一些记录总要响应一段时间（5-6秒），网络问题可能比较大。想问问论坛大佬们有什么好的国内服务器，磁盘有个20G以上就够了。",
+      "url": "https://www.nodeseek.com/post-1137644-1",
+      "title": "阿里云CDT/ECS 5年非抢占式实例实测280.12购买成功",
+      "summary": "这个要新人才是这个价格，实测原来注销过的也算。对比了好几个老哥的建议，也喊ai分析了一下最后还是走的这个老哥的教程，推荐之下这个是最实用的。https://www.nodeseek.com/post-995502-1",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:26 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:56:12 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rl1uh",
+      "id": "h18tppr7",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137280-1",
-      "title": "圣诞到底还有那个商家值得期待",
-      "summary": "本来期待DMIT和bero的，现在大妈说不出美西特价了，还有其他什么不错的商家搞圣诞活动吗？",
+      "url": "https://www.nodeseek.com/post-1137642-1",
+      "title": "为什么现在还没有重新开发操作系统的项目",
+      "summary": "Windows简直就是屎山+屎山，日常卡，资源占用高，臃肿，mac又封闭现在ai这么牛逼了，怎么就没有人出来干一个好用的系统而且适配软件这种也完全不是问题了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:42:13 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:52:25 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rklj7",
+      "id": "h18tpp0i",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137279-1",
-      "title": "我看美区的学生不是12个月免费吗？为什么大家都弄日区",
-      "summary": "RT，有什么不一样吗",
+      "url": "https://www.nodeseek.com/post-1137641-1",
+      "title": "阿里云CDT",
+      "summary": "多久可以看到扣费记录啊",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:50 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:50:34 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkksi",
+      "id": "h18tpo9t",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137278-1",
-      "title": "雷云 灵车积分免费送玩具鸡",
-      "summary": "https://www.thundervps.cloud/register?ref=76AC4V4P邀请奖励：好友通过您的链接/邀请码注册并完成Telegram绑定后，您可获得+50积分。新人Telegram奖励：受邀好友首次绑定Telegram后，好友本人也可同步获得+50积分。反作弊机制：为保证活动公平，被邀请",
+      "url": "https://www.nodeseek.com/post-1137640-1",
+      "title": "【NQ】测试一下impart抽奖奖品highendnetwork hinet",
+      "summary": "highendnetwork官网：https://billing.highendnetwork.comimpart群组：https://t.me/Impart_Chat可以关注一下",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:41 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:49:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkk1t",
+      "id": "h18tp7yj",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137277-1",
-      "title": "【TQ】Rak CN2暗改联通路由为4837后留档",
-      "summary": "暗改云IPv4回程IPv4大包回程UDP回程国际互联报告链接：https://tcpquality.ibsgss.uk/r/fgGZkfZm4H",
+      "url": "https://www.nodeseek.com/post-1137639-1",
+      "title": "jio或免费学生已无法调用aistudio里的4n",
+      "summary": "刚刚得知噩耗，目前应该只有APP端的可以用了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:08 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:46:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkjb4",
+      "id": "h18tp77u",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137276-1",
-      "title": "各位哥哥有什么推荐VPS的么，8c8g或者4c8g的，年付200多以内的，有没有ipv4无所谓，线路多快慢无所谓。",
-      "summary": "各位哥哥有什么推荐VPS的么，8c8g或者4c8g的，年付200多以内的，有没有ipv4无所谓，线路多快慢无所谓。",
+      "url": "https://www.nodeseek.com/post-1137638-1",
+      "title": "［慢收］vps.taxi 东京 $10/年、三刀月付，洛杉矶 $10/年、三刀",
+      "summary": "收东京SoftBank$10/年、三刀月付，洛杉矶LA$10/年、三刀。带价私信，剩余价值+溢价带价来，走中介我付费，IP不送中。",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:06 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:45:43 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkikf",
+      "id": "h18tp6h5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137275-1",
-      "title": "[NQ]Bage SGS 新加坡原生IP留档 月付3.99 USD",
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m85.149.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+      "url": "https://www.nodeseek.com/post-1137637-1",
+      "title": "Gmail，没法注册了。",
+      "summary": "前置：目前是ios登录了7个号。全部自己注册。近一个月注册了3个号，感觉设备风控了，有这个可能吗？前面的号都没问题，全部可以跳过手机，第7个号，注册完后电脑登录必须接码了，用老婆手机号过了。自己的已经提示上限。然后准备注册第8个，今天注册必须填手机号，住宅ip，机场ip都换过了，没用。像这种设备被风控，等时间能自动",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:40:01 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:41:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkhtq",
+      "id": "h18tp5qg",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137274-1",
-      "title": "【出】绿云 JP 东京 IIJ 2222 三年付 内存+流量双翻倍（2C4G/1.5T）29年4月到期 包Push",
+      "url": "https://www.nodeseek.com/post-1137636-1",
+      "title": "冷的连输入法都抖起来了.",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:39:59 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:36:58 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkh31",
+      "id": "h18tp4zr",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137273-1",
-      "title": "收张Tmobile 0刀实体卡",
-      "summary": "如题季付就好了1k以上不谈",
+      "url": "https://www.nodeseek.com/post-1137635-1",
+      "title": "谷歌又在灰测新模型了",
+      "summary": "今天看Token消耗列表突然发现的antigravity-model-1535",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:38:45 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:32:00 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkgcc",
+      "id": "h18tp492",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137272-1",
-      "title": "注册谷歌账号",
-      "summary": "想注册一个新谷歌号，现在注册谷歌账号都要认证手机了吗？在gmail和youtube里注册都要验证手机。谷歌商店验证提示错误，扫码短信又发不出去。",
+      "url": "https://www.nodeseek.com/post-1137634-1",
+      "title": "活动领115靓号最多可领取80TB",
+      "summary": "限时活动https://hotclaw.site口令：11588880T永久空间的账号价格童叟无欺，欢迎选购",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:38:07 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:25:28 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkfln",
+      "id": "h18tp3id",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137271-1",
-      "title": "【TQ】DMIT-LAX-Pro-1h2g-20G-1T@1G 11.9/m退款前留档",
-      "summary": "摸完了这波正价，索然无味，感觉并不构成和Megabox的容错备胎，准备三天内退款感谢大妈友好机制让我MJJIPv4回程IPv4大包回程UDP回程国际互联报告链接：https://tcpquality.ibsgss.uk/r/eOI5jFPZd6",
+      "url": "https://www.nodeseek.com/post-1137633-1",
+      "title": "typora的beta版本好难用啊",
+      "summary": "加了一堆莫名其妙的功能好多bug好累赘想要回退回去了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:37:49 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:24:12 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rkeuy",
+      "id": "h18tp1aa",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137270-1",
-      "title": "剩余五折速出isif-cm特价鸡",
-      "summary": "G口，月4Tb流量hk&&jp双区域NS邮箱交易",
+      "url": "https://www.nodeseek.com/post-1137630-1",
+      "title": "【收】在线收一个DMIT LAX.AS3.Pro.TINY 在线秒回不墨迹",
+      "summary": "收一个DMITLAX.AS3.Pro.TINY在线秒回不墨迹",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:37:40 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:12:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjyjo",
+      "id": "h18tok8b",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137269-1",
-      "title": "【出】VMISS TRI BASIC 68段 4.5cad月付",
-      "summary": "谷歌没有送中，三网速度正常，可以看我以前的帖子溢价160包push可中介，买家出中介费，可直接转VPS剩余价值详情项目数值续费金额4.50CAD·月付汇率1CAD=4.643CNY交易日期2026-12-17到期日期2027-07-21剩余天数216天/30天(100.0%)剩余价值¥150.43≈32.40CAD",
+      "url": "https://www.nodeseek.com/post-1137628-1",
+      "title": "买域名在哪买啊",
+      "summary": "rt，最近想搞个年费便宜点的域名",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:55 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:09:01 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjxsz",
+      "id": "h18tojhm",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137268-1",
-      "title": "sub2api或cpa这类反代程序对部署的VPS有要求吗？",
-      "summary": "需要纯净的IP吗？另外chatgptteam反代不会封订阅吧？",
+      "url": "https://www.nodeseek.com/post-1137627-1",
+      "title": "今天刚学会抽鞭子大法，让ai教ai做事效率高多了。想知道还有什么我没有解锁的进阶技巧吗【可付费】",
+      "summary": "前阵子被gpt的又猪问题又多还嘴硬给气哭了，问我朋友怎么办，他推荐是叫一个ai来监工另一个ai。我试了下果然顺利多了，ai的提示词更省token效率也更高Ilikevibecoding。想知道还有什么技巧是我还没有领悟，但是很值得掌握的",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:19 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:07:31 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjx2a",
+      "id": "h18toiqx",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137267-1",
-      "title": "【出】今天搞了个大🐔🐔，切了一堆4c4g养马专用鸡，创始人价格7R/M一台，长期的～",
-      "summary": "RT下单AFF直达，立减5%：https://www.vpsnat.com/register?aff=AFF-228-XWHFUX7J下单无AFF直达，无优惠：https://www.vpsnat.com/instances/create?package=365&plan=418现在亏本，回本后涨价～人多会",
+      "url": "https://www.nodeseek.com/post-1137626-1",
+      "title": "好喜欢ac娘",
+      "summary": "很灵动",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:14 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:07:14 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjwbl",
+      "id": "h18toi08",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137266-1",
-      "title": "抽 v6vps HK 独立IPv4 中国优化 续费 $5.99/月 别炒了，白送！！MJJ我为人人 人人为我！",
-      "summary": "24小时后开奖！我出转移费用！开奖链接",
+      "url": "https://www.nodeseek.com/post-1137625-1",
+      "title": "gptk12",
+      "summary": "大家的子号活了多久",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:36:08 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:05:50 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjvkw",
+      "id": "h18toh9j",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137265-1",
-      "title": "圣诞节Gemini还会有活动吗",
-      "summary": "或者近期还有什么优惠套餐吗99刀能接受，但是黑五没有刷出来啊另外再问下各位大佬，支付的话必须要有visa或者万事达的信用卡吗，如果没有的话还有其他办法吗",
+      "url": "https://www.nodeseek.com/post-1137624-1",
+      "title": "Claude Ultra还有5h限制吗？",
+      "summary": "Max有5h可以理解，为什么ClaudeUltra还会有5h？而且觉得额度减少了很多，这是错觉吗？还是真减少额度了？一直用OpusMax另外CodexPro6.3AstraMax一天就用了60%+，是额度减少了还是我用多了？同样是200$，反而觉得AntigravityUltra20x更耐用，（本人一直用NeonE",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:34:51 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:03:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18rjuu7",
+      "id": "h18togiu",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137264-1",
-      "title": "[NQ] VMISS tri 晚高峰",
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.236.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+      "url": "https://www.nodeseek.com/post-1137623-1",
+      "title": "预出lowendrack 9.9刀/月",
+      "summary": "nq：https://report.check.place/ip/11DGQY7FO.svghttps://report.check.place/net/OELSQQKXQ.svg",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Thu, 17 Dec 2026 14:34:51 GMT",
+      "publishedAt": "Thu, 17 Dec 2026 19:03:34 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
