@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T01:04:13.910Z",
-  "startedAt": "2026-12-18T01:04:12.050Z",
+  "generatedAt": "2026-12-18T07:27:38.372Z",
+  "startedAt": "2026-12-18T07:27:37.279Z",
   "total": 171,
-  "newCount": 20,
+  "newCount": 21,
   "stats": {
     "epic": 0,
     "steam": 4,
@@ -84,6 +84,24 @@
       "tags": [
         "steam",
         "限时免费"
+      ]
+    },
+    {
+      "id": "3893",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
+      "title": "Nightholme Playtest (Steam) Key Giveaway",
+      "summary": "Wraithford is calling, Grimrunners! Nightholme playtest keys are free on Alienware Arena while keys last, giving you access to the first closed playtest running December 17-20. Hunt alone or in duos i…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
+      "publishedAt": "2026-12-17 22:08:41",
+      "expiresAt": "2026-12-20 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
       ]
     },
     {
@@ -1146,24 +1164,6 @@
       "tags": [
         "gamerpower",
         "PC, Steam"
-      ]
-    },
-    {
-      "id": "2965",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/world-of-tanks-invite-bonus-code-giveaway",
-      "title": "World of Tanks - Invite/Bonus Code Giveaway",
-      "summary": "Unlock free in-game rewards with your World of Tanks Invite or Bonus Code. Whether you're a new or existing player, you can claim your code today. Please note that the rewards will vary depending on y…",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/670e6cc612e0c.jpg",
-      "publishedAt": "2024-10-15 09:23:18",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC"
       ]
     },
     {
@@ -2750,340 +2750,340 @@
       ]
     },
     {
-      "id": "h18uc7hj",
+      "id": "h19bd65i",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137789-1",
-      "title": "甲骨文 每日速通ABC 我们还是好兄弟",
+      "url": "https://www.nodeseek.com/post-1138778-1",
+      "title": "既然正价鸡放完货了，轮到我收一台特价机了，美西的特价机大妈的",
+      "summary": "有的私或者直接报",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd5et",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138777-1",
+      "title": "DMIT 最近怎么不出年付特价套餐了？",
+      "summary": "最近关注了一段时间DMIT，感觉年付特价套餐越来越少了。之前还想着蹲一个美西优化线路的年付小鸡，不知道后面还有没有机会。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:15 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd4o4",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138776-1",
+      "title": "不讲线路，只看性能的大鸡有什么推荐的吗",
+      "summary": "RT，2C8G以上的大鸡，线不线路的无所谓，性能好一点的大鸡有推荐的吗?",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:15 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd3xf",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138775-1",
+      "title": "收批鸡 zappie/rabisu/vipcloud/Haruka/Mxroute/halo商城/1panel/恒创/HostSailor/Panstar-HK",
+      "summary": "Zappie南非/智利3.6刀/半年报价收Rabisu土耳其9.99+85收Vipcloud创始人4C/8G/35+50G/35Mbps+280收Henghost的hk198298款的机报价收Haruka9.99刀+35收Panstar-HKSSpecial$6.10/年+180收Mxroute邮局10刀3年+20",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:06 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd36q",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138774-1",
+      "title": "【出】总价60出V6VPS 香港 V6 LXC 4.8刀年付",
+      "summary": "配置：1核·512MB·1GB·200Mbps本期流量：1.59GB/1000GB到期：2027-12-07剩354天口令，NS邮箱push",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:04 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd2g1",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138773-1",
+      "title": "dmit jp 机柜准备中",
+      "summary": "？",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:26:40 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd1pc",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138772-1",
+      "title": "【收】趁DMIT正价放货，+1200 收 Malibu，非179段，新老款不限",
+      "summary": "RT，之前没有收到，这次看正价放货，随缘收~~~",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:55 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd0yn",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138771-1",
+      "title": "收斯巴达 48刀 e5",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:04:10 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:25:51 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc6qu",
+      "id": "h19bd07y",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137788-1",
-      "title": "某某大学在职研究生 fq境外网站 辨别是非能力下降",
+      "url": "https://www.nodeseek.com/post-1138770-1",
+      "title": "还是买了一个月的Dmit试试水。不行再换。",
+      "summary": "前情提要",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:39 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcjwo",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138769-1",
+      "title": "大妈本轮补货结束了",
+      "summary": "不是说半小时下架吗？我刚到付款界面，圣诞还会补货吗",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcj5z",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138768-1",
+      "title": "大妈变小丑",
+      "summary": "已下架，错过拍大腿🦵",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:13 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcifa",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138767-1",
+      "title": "muse邀请30买满",
+      "summary": "卖的联系我",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:24:53 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bchol",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138766-1",
+      "title": "GPT Team老车补一人 长期使用 85r/月",
+      "summary": "RT",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:24:50 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcgxw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138765-1",
+      "title": "【含AFF】免费动态住宅代理流量CDK",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:04:00 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:07 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc605",
+      "id": "h19bcg77",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137787-1",
-      "title": "新加坡或亚太大流量非优化线路鸡有推荐吗",
-      "summary": "G口，月流量30-100T小一点的也行可以多买几台，不要优化线路",
+      "url": "https://www.nodeseek.com/post-1138764-1",
+      "title": "大妈卖完了，这次只放货了 30 分钟",
+      "summary": "我去大家消费力这么猛",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:02:08 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc59g",
+      "id": "h19bcept",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137786-1",
-      "title": "建站机有啥推荐的吗",
-      "summary": "rt目前性价比最高的！有佬能说下吗",
+      "url": "https://www.nodeseek.com/post-1138762-1",
+      "title": "大妈真是秒没啊",
+      "summary": "来晚了，大腿都拍肿了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:02:04 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:48 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc3s2",
+      "id": "h19bcdz4",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137784-1",
-      "title": "[出]溢价2200，出 299欧 V.ps Tokyo Gen2 Friendship gamil原邮",
-      "summary": "挂探针上吃灰，出了吧。如图所示，剩余价值1607，溢价2.2k合计3807，gmail邮箱，不刀。不包中介，中介推荐福尔摩斯，也是之前福尔摩斯佬代出机器。",
+      "url": "https://www.nodeseek.com/post-1138761-1",
+      "title": "出域名 ooo.mom,url.pics,img.pics……",
+      "summary": "域名价格过期日期备案注册商续费备注moe.lat￥1202027-12-09❌Dynadot￥182WordPress|¥164url.pics￥2882027-12-17❌Dynadot¥183onamae|¥155img.pics￥3882027-11-09❌Atom¥183同上↑img.mba￥2582027",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:01:13 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:42 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc31d",
+      "id": "h19bcd8f",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137783-1",
-      "title": "Rust究竟是个啥东西？感觉全世界的软件都要被ai用rust重写一遍了",
-      "summary": "有懂编程的大佬解释一下吗？rust真的这么高效吗？",
+      "url": "https://www.nodeseek.com/post-1138760-1",
+      "title": "dmit 补货卖完了",
+      "summary": "至此，第二批放货存活时间50分钟",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:00:55 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:39 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc1jz",
+      "id": "h19bbwx5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137781-1",
-      "title": "【收+800】netcup RS1000 G9.5 iv PRO MNZ JUN25 美东 硬盘翻倍",
-      "summary": "4C（EPYC7702）/8GDDR4ECC/320GSSD（160G翻倍款）7.4o那款账号已备好，push收，+800，包中介，有意私",
+      "url": "https://www.nodeseek.com/post-1138759-1",
+      "title": "大妈已下架, 错过拍大腿",
+      "summary": "是不是搞饥饿营销的这样搞我感觉圣诞也不会出优惠了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:00:44 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:15 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc0ta",
+      "id": "h19bbw6g",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137780-1",
-      "title": "美财长：允许向中国出售英伟达H200芯片",
-      "summary": "12月16日，美国财长贝森特在迈阿密Am­e­r­i­caBu­s­i­n­e­ssFo­r­um与玛丽亚·巴蒂罗姆对话。主持人问，中美之间的竞争还在加深，如果一些先进芯片已经去了中国，美国还怎么指望赢。他表示，特朗普已将对华AI芯片出口的“硬界线”划在英伟达H200上——H200及性能低于该级别的产品可以售予中国",
+      "url": "https://www.nodeseek.com/post-1138758-1",
+      "title": "190 收个taxi la 24刀年付",
+      "summary": "RT",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:59:47 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubki0",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137779-1",
-      "title": "甲骨云又失败了",
-      "summary": "天知道什么时候能撬开这个龟壳...",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:59:43 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubjrb",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137778-1",
-      "title": "Codemagic 免费 Mac mini M2 时长砍半了（500分钟变250分钟），有啥替代方案吗？",
-      "summary": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用。邮件里说这几个月M2排队实在太严重",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:48 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubi9x",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137776-1",
-      "title": "AI 额度你们都用来干嘛",
-      "summary": "平时上班的时候，基本上每天用70%的5h限制现在休长假，不知道用来干什么好你们有没有啥好方案，把这些额度转化成收益GPTPlus",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:15 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubhj8",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137775-1",
-      "title": "请教美区PP注册问题",
-      "summary": "RT，有没有靠谱的成品美区PP账号出售？或者提供一条龙代注册服务的，tg上骗子多，不靠谱。这玩意注册成功之后也极容易被封控，不知有何捷径或者高招？",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:03 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubgsj",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137774-1",
-      "title": "记录一下自己折腾自建服务的踩坑清单（持续更新）",
-      "summary": "最近在折腾几台小机器上自建服务，把踩过的坑记一下，方便后来人少走弯路：反代和SSL证书自动续期一定要分开测，先跑通证书再上反代，不然排查起来很乱。端口冲突先用ss-tlnp看清楚，别急着改配置。定时任务里的脚本路径一定写绝对路径，cron的环境变量和登录shell不一样。备份一定要验证能不能恢复，不然等于没备份。后",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:57:05 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubfb5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137772-1",
-      "title": "\"帮顶\"战机 这种是不是可以击落了？",
-      "summary": "@asdasda2w@admin@酒神p:发错板块了😅",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:57 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubekg",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137771-1",
-      "title": "gpt dot chat还是免费的",
-      "summary": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:08 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubdtr",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137770-1",
-      "title": "MD，Claude升级PRO就kyc，又没有护照",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:04 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uaxih",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137769-1",
-      "title": "👤 Apple ID 中国大陆账户换区限制",
-      "summary": "从现在起，将外区AppleID改为中国大陆地区，必须有中国大陆手机码，且需要验证。换区成功后，必须等待90天才能再次换区。从2027年1月21日起，如果你将中国大陆AppleID改为外区，必须等待90天才能再改回中国大陆。外区换外区不受影响。Apple支持不能跳过等待期。⚠️注意，换区是更改AppleID账户所属地",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:37 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uawrs",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137768-1",
-      "title": "【人找车】小秘书SJC 100G",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uaw13",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137767-1",
-      "title": "你们说deepseek会有我们不知道的后台审计吗？想破限让它搞点特殊的东西会不会有风险？",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:10 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uavae",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137766-1",
-      "title": "[收] 无限收阿里云国际版账号 cdt香港",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:52:53 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:00 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
@@ -3092,340 +3092,358 @@
   ],
   "newItems": [
     {
-      "id": "h18uc7hj",
+      "id": "3893",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
+      "title": "Nightholme Playtest (Steam) Key Giveaway",
+      "summary": "Wraithford is calling, Grimrunners! Nightholme playtest keys are free on Alienware Arena while keys last, giving you access to the first closed playtest running December 17-20. Hunt alone or in duos i…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24a3b918429.jpg",
+      "publishedAt": "2026-12-17 22:08:41",
+      "expiresAt": "2026-12-20 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam"
+      ]
+    },
+    {
+      "id": "h19bd65i",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137789-1",
-      "title": "甲骨文 每日速通ABC 我们还是好兄弟",
+      "url": "https://www.nodeseek.com/post-1138778-1",
+      "title": "既然正价鸡放完货了，轮到我收一台特价机了，美西的特价机大妈的",
+      "summary": "有的私或者直接报",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd5et",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138777-1",
+      "title": "DMIT 最近怎么不出年付特价套餐了？",
+      "summary": "最近关注了一段时间DMIT，感觉年付特价套餐越来越少了。之前还想着蹲一个美西优化线路的年付小鸡，不知道后面还有没有机会。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:15 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd4o4",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138776-1",
+      "title": "不讲线路，只看性能的大鸡有什么推荐的吗",
+      "summary": "RT，2C8G以上的大鸡，线不线路的无所谓，性能好一点的大鸡有推荐的吗?",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:15 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd3xf",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138775-1",
+      "title": "收批鸡 zappie/rabisu/vipcloud/Haruka/Mxroute/halo商城/1panel/恒创/HostSailor/Panstar-HK",
+      "summary": "Zappie南非/智利3.6刀/半年报价收Rabisu土耳其9.99+85收Vipcloud创始人4C/8G/35+50G/35Mbps+280收Henghost的hk198298款的机报价收Haruka9.99刀+35收Panstar-HKSSpecial$6.10/年+180收Mxroute邮局10刀3年+20",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:06 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd36q",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138774-1",
+      "title": "【出】总价60出V6VPS 香港 V6 LXC 4.8刀年付",
+      "summary": "配置：1核·512MB·1GB·200Mbps本期流量：1.59GB/1000GB到期：2027-12-07剩354天口令，NS邮箱push",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:27:04 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd2g1",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138773-1",
+      "title": "dmit jp 机柜准备中",
+      "summary": "？",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:26:40 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd1pc",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138772-1",
+      "title": "【收】趁DMIT正价放货，+1200 收 Malibu，非179段，新老款不限",
+      "summary": "RT，之前没有收到，这次看正价放货，随缘收~~~",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:55 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bd0yn",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138771-1",
+      "title": "收斯巴达 48刀 e5",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:04:10 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:25:51 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc6qu",
+      "id": "h19bd07y",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137788-1",
-      "title": "某某大学在职研究生 fq境外网站 辨别是非能力下降",
+      "url": "https://www.nodeseek.com/post-1138770-1",
+      "title": "还是买了一个月的Dmit试试水。不行再换。",
+      "summary": "前情提要",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:39 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcjwo",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138769-1",
+      "title": "大妈本轮补货结束了",
+      "summary": "不是说半小时下架吗？我刚到付款界面，圣诞还会补货吗",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcj5z",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138768-1",
+      "title": "大妈变小丑",
+      "summary": "已下架，错过拍大腿🦵",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:25:13 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcifa",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138767-1",
+      "title": "muse邀请30买满",
+      "summary": "卖的联系我",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:24:53 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bchol",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138766-1",
+      "title": "GPT Team老车补一人 长期使用 85r/月",
+      "summary": "RT",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Fri, 18 Dec 2026 07:24:50 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h19bcgxw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1138765-1",
+      "title": "【含AFF】免费动态住宅代理流量CDK",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:04:00 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:07 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc605",
+      "id": "h19bcg77",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137787-1",
-      "title": "新加坡或亚太大流量非优化线路鸡有推荐吗",
-      "summary": "G口，月流量30-100T小一点的也行可以多买几台，不要优化线路",
+      "url": "https://www.nodeseek.com/post-1138764-1",
+      "title": "大妈卖完了，这次只放货了 30 分钟",
+      "summary": "我去大家消费力这么猛",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:02:08 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:05 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc59g",
+      "id": "h19bcept",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137786-1",
-      "title": "建站机有啥推荐的吗",
-      "summary": "rt目前性价比最高的！有佬能说下吗",
+      "url": "https://www.nodeseek.com/post-1138762-1",
+      "title": "大妈真是秒没啊",
+      "summary": "来晚了，大腿都拍肿了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:02:04 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:48 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc3s2",
+      "id": "h19bcdz4",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137784-1",
-      "title": "[出]溢价2200，出 299欧 V.ps Tokyo Gen2 Friendship gamil原邮",
-      "summary": "挂探针上吃灰，出了吧。如图所示，剩余价值1607，溢价2.2k合计3807，gmail邮箱，不刀。不包中介，中介推荐福尔摩斯，也是之前福尔摩斯佬代出机器。",
+      "url": "https://www.nodeseek.com/post-1138761-1",
+      "title": "出域名 ooo.mom,url.pics,img.pics……",
+      "summary": "域名价格过期日期备案注册商续费备注moe.lat￥1202027-12-09❌Dynadot￥182WordPress|¥164url.pics￥2882027-12-17❌Dynadot¥183onamae|¥155img.pics￥3882027-11-09❌Atom¥183同上↑img.mba￥2582027",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:01:13 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:42 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc31d",
+      "id": "h19bcd8f",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137783-1",
-      "title": "Rust究竟是个啥东西？感觉全世界的软件都要被ai用rust重写一遍了",
-      "summary": "有懂编程的大佬解释一下吗？rust真的这么高效吗？",
+      "url": "https://www.nodeseek.com/post-1138760-1",
+      "title": "dmit 补货卖完了",
+      "summary": "至此，第二批放货存活时间50分钟",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:00:55 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:39 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc1jz",
+      "id": "h19bbwx5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137781-1",
-      "title": "【收+800】netcup RS1000 G9.5 iv PRO MNZ JUN25 美东 硬盘翻倍",
-      "summary": "4C（EPYC7702）/8GDDR4ECC/320GSSD（160G翻倍款）7.4o那款账号已备好，push收，+800，包中介，有意私",
+      "url": "https://www.nodeseek.com/post-1138759-1",
+      "title": "大妈已下架, 错过拍大腿",
+      "summary": "是不是搞饥饿营销的这样搞我感觉圣诞也不会出优惠了",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 01:00:44 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:15 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h18uc0ta",
+      "id": "h19bbw6g",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137780-1",
-      "title": "美财长：允许向中国出售英伟达H200芯片",
-      "summary": "12月16日，美国财长贝森特在迈阿密Am­e­r­i­caBu­s­i­n­e­ssFo­r­um与玛丽亚·巴蒂罗姆对话。主持人问，中美之间的竞争还在加深，如果一些先进芯片已经去了中国，美国还怎么指望赢。他表示，特朗普已将对华AI芯片出口的“硬界线”划在英伟达H200上——H200及性能低于该级别的产品可以售予中国",
+      "url": "https://www.nodeseek.com/post-1138758-1",
+      "title": "190 收个taxi la 24刀年付",
+      "summary": "RT",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:59:47 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubki0",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137779-1",
-      "title": "甲骨云又失败了",
-      "summary": "天知道什么时候能撬开这个龟壳...",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:59:43 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubjrb",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137778-1",
-      "title": "Codemagic 免费 Mac mini M2 时长砍半了（500分钟变250分钟），有啥替代方案吗？",
-      "summary": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用。邮件里说这几个月M2排队实在太严重",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:48 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubi9x",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137776-1",
-      "title": "AI 额度你们都用来干嘛",
-      "summary": "平时上班的时候，基本上每天用70%的5h限制现在休长假，不知道用来干什么好你们有没有啥好方案，把这些额度转化成收益GPTPlus",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:15 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubhj8",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137775-1",
-      "title": "请教美区PP注册问题",
-      "summary": "RT，有没有靠谱的成品美区PP账号出售？或者提供一条龙代注册服务的，tg上骗子多，不靠谱。这玩意注册成功之后也极容易被封控，不知有何捷径或者高招？",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:58:03 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubgsj",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137774-1",
-      "title": "记录一下自己折腾自建服务的踩坑清单（持续更新）",
-      "summary": "最近在折腾几台小机器上自建服务，把踩过的坑记一下，方便后来人少走弯路：反代和SSL证书自动续期一定要分开测，先跑通证书再上反代，不然排查起来很乱。端口冲突先用ss-tlnp看清楚，别急着改配置。定时任务里的脚本路径一定写绝对路径，cron的环境变量和登录shell不一样。备份一定要验证能不能恢复，不然等于没备份。后",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:57:05 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubfb5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137772-1",
-      "title": "\"帮顶\"战机 这种是不是可以击落了？",
-      "summary": "@asdasda2w@admin@酒神p:发错板块了😅",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:57 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubekg",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137771-1",
-      "title": "gpt dot chat还是免费的",
-      "summary": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:08 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18ubdtr",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137770-1",
-      "title": "MD，Claude升级PRO就kyc，又没有护照",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:54:04 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uaxih",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137769-1",
-      "title": "👤 Apple ID 中国大陆账户换区限制",
-      "summary": "从现在起，将外区AppleID改为中国大陆地区，必须有中国大陆手机码，且需要验证。换区成功后，必须等待90天才能再次换区。从2027年1月21日起，如果你将中国大陆AppleID改为外区，必须等待90天才能再改回中国大陆。外区换外区不受影响。Apple支持不能跳过等待期。⚠️注意，换区是更改AppleID账户所属地",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:37 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uawrs",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137768-1",
-      "title": "【人找车】小秘书SJC 100G",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uaw13",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137767-1",
-      "title": "你们说deepseek会有我们不知道的后台审计吗？想破限让它搞点特殊的东西会不会有风险？",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:53:10 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h18uavae",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1137766-1",
-      "title": "[收] 无限收阿里云国际版账号 cdt香港",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 18 Dec 2026 00:52:53 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:00 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
