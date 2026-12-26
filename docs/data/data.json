@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T23:37:00.251Z",
-  "startedAt": "2026-12-25T23:36:59.159Z",
+  "generatedAt": "2026-12-26T03:42:18.182Z",
+  "startedAt": "2026-12-26T03:42:17.017Z",
   "total": 172,
-  "newCount": 21,
+  "newCount": 22,
   "stats": {
     "epic": 0,
     "steam": 4,
@@ -33,16 +33,16 @@
       ]
     },
     {
-      "id": "5557680",
+      "id": "4680240",
       "source": "steam",
       "sourceName": "Steam",
-      "url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/",
-      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+      "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/",
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
       "summary": "Steam 限时免费（100% off）",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/header.jpg",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/header.jpg",
       "publishedAt": null,
       "expiresAt": null,
       "tags": [
@@ -69,21 +69,57 @@
       ]
     },
     {
-      "id": "4680240",
+      "id": "5557680",
       "source": "steam",
       "sourceName": "Steam",
-      "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/",
-      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/",
+      "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
       "summary": "Steam 限时免费（100% off）",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/header.jpg",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557680/header.jpg",
       "publishedAt": null,
       "expiresAt": null,
       "tags": [
         "steam",
         "限时免费"
+      ]
+    },
+    {
+      "id": "3555",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "summary": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it o…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "publishedAt": "2026-12-25 21:16:39",
+      "expiresAt": "2027-01-02 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Epic Games Store"
+      ]
+    },
+    {
+      "id": "3916",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "summary": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigg…",
+      "kind": "freebie",
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "publishedAt": "2026-12-25 19:57:38",
+      "expiresAt": "2027-01-08 23:59:00",
+      "tags": [
+        "gamerpower",
+        "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S"
       ]
     },
     {
@@ -279,24 +315,6 @@
       "imageUrl": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
       "publishedAt": "2026-12-23 14:20:40",
       "expiresAt": "2027-01-01 23:59:00",
-      "tags": [
-        "gamerpower",
-        "PC, Itch.io, DRM-Free"
-      ]
-    },
-    {
-      "id": "3765",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-      "title": "Poubelle City (Itch.io) Giveaway",
-      "summary": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-      "publishedAt": "2026-12-23 11:22:34",
-      "expiresAt": "2026-12-25 23:59:00",
       "tags": [
         "gamerpower",
         "PC, Itch.io, DRM-Free"
@@ -1146,24 +1164,6 @@
       "tags": [
         "gamerpower",
         "PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS"
-      ]
-    },
-    {
-      "id": "3568",
-      "source": "gamerpower",
-      "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/deadswitch-combat-soldier-bundle-steam-giveaway",
-      "title": "Deadswitch Combat: Soldier Bundle (Steam) Giveaway",
-      "summary": "Claim your free Deadswitch Combat: Soldier Bundle Steam DLC key and unlock all 300+ soldier items! Please note this DLC giveaway requires the base game and 5 ARP to claim a key. Fortunately, you can e…",
-      "kind": "freebie",
-      "category": "game",
-      "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69d44cc9b09a2.jpg",
-      "publishedAt": "2026-04-06 20:16:09",
-      "expiresAt": null,
-      "tags": [
-        "gamerpower",
-        "PC, Steam"
       ]
     },
     {
@@ -2769,340 +2769,340 @@
       ]
     },
     {
-      "id": "h34whs8",
+      "id": "h373jpi",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157579-1",
-      "title": "250出阿里云国际账号，已开CDT，剩余额度46USD",
-      "summary": "联通快乐机，全天无丢包。玩机时间少了，暂不需要了。已开hkCDT机子，现在是包年，2027年9月5日到期。机子可转为按量付费就会退回约19USD。账户余额为27.87USD。剩余约46USD晚高峰tq：https://tcpquality.ibsgss.uk/r/p7pwZW0wtn",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:27:16 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wh1j",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157578-1",
-      "title": "Bybit过kyc",
-      "summary": "你们都是怎么过的kyc啊",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:26:30 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wfk5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157576-1",
-      "title": "真嗨啊，昨天刚开的Pro，猛蹬掉~60%额度，重置了，然后明天还有续杯",
-      "summary": "GPT这波很咯啊，这一对比，我原来开的Plus果然不香了，哈哈哈哈",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:20:59 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wetg",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157575-1",
-      "title": "现在登录tiktok不需要家庭宽带了吧？",
-      "summary": "用dmit的小鸡这样的机房IP也可以持续运营tk了么？有懂的大佬吗？",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:18:36 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34we2r",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157574-1",
-      "title": "aws身份认证咋搞？有佬搞过吗",
-      "summary": "我用的是u卡。。。",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:16:23 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wdc2",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157573-1",
-      "title": "收一台云途的日本 JP.BGP.Nano 年付187.5的",
-      "summary": "要带IX端口Rt带价格来可以溢价~~~~",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:15:55 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wcld",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157572-1",
-      "title": "GPT明天即将重置",
-      "summary": "rt",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:12:20 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wbuo",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157571-1",
-      "title": "【收】VMISS US.LA.TRI.Core 9CAD 月付，手持 Basic4.5CAD 可换",
-      "summary": "收一台VMISSUS.LA.TRI.Core，9CAD月付版。手里有一台Basic，可补差价换，也可直接收。有意出的大佬带价PM，感谢！",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:11:04 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wb3z",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157570-1",
-      "title": "【收】+150 PPFlight，global，33年付",
-      "summary": "+30～50收，Datawave，USPremium黑五套餐，年付368/648+100～200收，panstar，LAXPre.DC2折扣款，最好是mini，lightlayer，新加坡小水管，配置忘了",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:10:00 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vusp",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157569-1",
-      "title": "想发泰国TK 有好一点的干净一点小鸡鸡推荐吗？",
-      "summary": "我是刚刚学跨境电商老师说，做TK必须发视频引流，然后好像这养号啥的都挺麻烦的，一定要有一个干净，固定的一直登录，然后在这上发作品。但是我也不太懂这些东西，这是纯新手，然后希望有知道的懂的大佬能给推荐一下，超级感谢！",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:08:34 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vu20",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157568-1",
-      "title": "一天无限 Astra 6.3 能用来干啥",
+      "url": "https://www.nodeseek.com/post-1157973-1",
+      "title": "Oh Bero，这个圣诞我都对你做了什么？？？",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:57 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:41:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vtbb",
+      "id": "h373iyt",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157567-1",
-      "title": "找一个isp代理商，陆续给量",
-      "summary": "美国，ip质量，c段，欺诈分，然后建议是三大运营商或者说第二梯队的",
+      "url": "https://www.nodeseek.com/post-1157972-1",
+      "title": "ShockHosting FRA VPS测试",
+      "summary": "硬件基准IPv4质量IPv6质量网络测速",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:17 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:40:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vskm",
+      "id": "h373i84",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157566-1",
-      "title": "大家手头都有几只小鸡，我5只小鸡三个玩具鸡，俩个建站鸡，都玩不过来了，你们怎么管理那么多小鸡",
+      "url": "https://www.nodeseek.com/post-1157971-1",
+      "title": "chatgpt plus真变垃圾了",
+      "summary": "刚重置的额度，网页使用6.3Astra中问了一个问题连续聊天不到二十分钟，额度下去7%",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:40:21 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h373hhf",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157970-1",
+      "title": "【收】+250收Bero 89o十周年款",
+      "summary": "10周年89o那一款的",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:40:07 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h373165",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157969-1",
+      "title": "你们的VIP Cloud开通了吗",
+      "summary": "昨天买的活动款什么时候开通，等好久",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:39:48 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h3730fg",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157968-1",
+      "title": "请各位大佬帮忙评估下Racknerd之前黑五机器是否还有续费必要",
+      "summary": "我24年购买的racknerd黑五优惠🐔（24.91刀的2C2.5G40GB1Tbps3TB），之前在爱尔兰Dublin机房，三网延迟都高，但线路啥的好歹连通。最近换到美西洛杉矶DC03机房（看网上说dc02、dc03、圣何塞国内访问友好，不小心选择了dc03）,分配了192.129.*.*ip，ping延迟还好",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:39:36 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372zor",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157967-1",
+      "title": "+30 【收】PPF LITE M2或者PLUS S2",
+      "summary": "如题，收收收哪位大佬忍痛割爱。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:38:08 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372yy2",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157966-1",
+      "title": "佬们现在都用什么工具激活 Windows？",
+      "summary": "想问问各位佬，现在激活Windows10/11都用什么工具？有没有比较干净、靠谱、没有捆绑软件的？求佬们推荐一下，感谢！",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:38:02 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372y7d",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157965-1",
+      "title": "老车 Spotify 尼区 包年65米，跳车3个位，现补位，可帮换区 需要联系",
+      "summary": "老车Spotify尼区包年65米需要联系TG：https://t.me/maopeter正常这车很稳定，万一翻车会按比例售后，放心上",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:37:57 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372xgo",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157964-1",
+      "title": "有关苹果资源机的问题，想咨询一下有经验的佬",
+      "summary": "小弟刚在拍拍京东自营店买了部17pm资源机商家标注的是准新、电池健康度100%想请教一下各位大佬，这种机器到手怎么验机",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:37:04 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372wpz",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157963-1",
+      "title": "居然是真的，反重力把我硬盘干掉两次",
+      "summary": "我还以为这些都是营销号的假消息，‘结果前天反重力把我硬盘干掉两次，才反应过来。刚好在那个版本蹬的太狠了，后边我把硬盘接口线拔了重插，顺便更新反重力才好了。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:57 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372vza",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157962-1",
+      "title": "【出】kiro学生号，充值自己的账号，可以用12个月，120",
+      "summary": "质保首登，规矩是这样的，可以谷歌、github，我的号4个月没啥事，用满12个月相当于一个月10块钱",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:40 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372v8l",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157961-1",
+      "title": "180出taxi la 30刀年付 剩余394天",
+      "summary": "push出！💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m88.135.*.*[0m[4mhttps://github.com/xykt/HardwareQu",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:35 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372uhw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157960-1",
+      "title": "6.3astra好像变笨了",
+      "summary": "开MAX让他升级一个项目，不仅毫无亮点，UI也一般般，功能也没法一步到位，还得调。似乎跟前两代没啥区别",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372e6m",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157959-1",
+      "title": "溢价2000收华南1699带对端，总价2600收1888",
+      "summary": "溢价2000收华南1699带对端",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:35:38 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372dfx",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157958-1",
+      "title": "【收】剩余价值 + ¥240 收 · Vmiss · US.LA.TRI.Basic ·八折年付40cad",
+      "summary": "收购信息目标机器：VmissUS.LA.TRI.Basic目标配置：CPU：1C，内存：1G，硬盘：10G，带宽：200M，流量：500G续费金额/周期：C$40.00（CAD加拿大元）/年付收购价格：剩余价值+¥260.00收",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:33:56 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372cp8",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157957-1",
+      "title": "【出】原价出taxi la isp 3$/月",
+      "summary": "如题，21出直接push，刚买的发现转年付是30$不是24$，退款得发工单所以原价出了",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:33:45 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372byj",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157956-1",
+      "title": "正价付费gemini，感觉不一样了",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:16 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:32:50 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vrtx",
+      "id": "h372b7u",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157565-1",
-      "title": "如果为了重置而加班，那么用 AI 是解放自己还是更好做牛马",
-      "summary": "用不完才是常态，下班远离工作才是正解，特别是重置前熬夜花token不是本末倒置",
+      "url": "https://www.nodeseek.com/post-1157955-1",
+      "title": "圣诞节openai发福利，免费一席位Business",
+      "summary": "绑卡直接领取领取链接",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:06:22 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:32:37 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vr38",
+      "id": "h372ah5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157564-1",
-      "title": "Codex 重設已到帳",
-      "summary": "快登吧，我的朋友們，我好虧，週額度重設就在明天",
+      "url": "https://www.nodeseek.com/post-1157954-1",
+      "title": "giffgaff封号问题",
+      "summary": "之前刚激活一个月就收到了封号邮件，app也打不开，我以为这就封号了呢，然后把esim断开之后就没管，前两天把app下回来发现能登上了，然后卡也有信号，这是封还是没封",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:06:09 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vqcj",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157563-1",
-      "title": "dmit la 挂了么?",
-      "summary": "出現錯誤操作未能完成，請稍後再試。(ref7a6fa07d83)",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:59:27 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vplu",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157562-1",
-      "title": "😭 openai 这是要我猝死吗，pro 重置一次然后说明天再重置一次",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:59:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vov5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157561-1",
-      "title": "咨询：paypal争议时效，收鸡有PP付款的可以收不？",
-      "summary": "paypal争议时效，收机有PP付款的可以收不？收VPS发现他账单是pp付款的百度搜索的是180天内可以争议，但是看论坛搜索1年内都可以争议请dajiba答疑（如果他的PP支付超过180天是不是可以收）",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:58:39 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vo4g",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157560-1",
-      "title": "gpt明天还有一次重置",
-      "summary": "就这？双倍额度也没有，自然重置跟重置卡到期前重置一点诚意没有",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:55:56 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34v7t6",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157559-1",
-      "title": "GPT终于重置了",
-      "summary": "rt，pro感觉还能蹬完，下午有一张重置卡到期，PLUS肯定是蹬不完了",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:54:06 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:31:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
@@ -3111,358 +3111,376 @@
   ],
   "newItems": [
     {
-      "id": "3915",
+      "id": "3555",
       "source": "gamerpower",
       "sourceName": "GamerPower",
-      "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-      "title": "The Seven Enchantments (Epic Games) Giveaway",
-      "summary": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt …",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "summary": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it o…",
       "kind": "freebie",
       "category": "game",
       "obtain": "free",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-      "publishedAt": "2026-12-25 17:02:30",
-      "expiresAt": "2026-12-29 23:59:00",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "publishedAt": "2026-12-25 21:16:39",
+      "expiresAt": "2027-01-02 23:59:00",
       "tags": [
         "gamerpower",
         "PC, Epic Games Store"
       ]
     },
     {
-      "id": "h34whs8",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157579-1",
-      "title": "250出阿里云国际账号，已开CDT，剩余额度46USD",
-      "summary": "联通快乐机，全天无丢包。玩机时间少了，暂不需要了。已开hkCDT机子，现在是包年，2027年9月5日到期。机子可转为按量付费就会退回约19USD。账户余额为27.87USD。剩余约46USD晚高峰tq：https://tcpquality.ibsgss.uk/r/p7pwZW0wtn",
+      "id": "3916",
+      "source": "gamerpower",
+      "sourceName": "GamerPower",
+      "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "summary": "Path of Exile 2 players can grab a free Conquerors of Wraeclast Mystery Box, normally 50 points. One per account, and only for accounts created before December 24, 2026. Open the in-game shop to trigg…",
       "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:27:16 GMT",
-      "expiresAt": null,
+      "category": "game",
+      "obtain": "free",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "publishedAt": "2026-12-25 19:57:38",
+      "expiresAt": "2027-01-08 23:59:00",
       "tags": [
-        "nodeseek"
+        "gamerpower",
+        "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S"
       ]
     },
     {
-      "id": "h34wh1j",
+      "id": "h373jpi",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157578-1",
-      "title": "Bybit过kyc",
-      "summary": "你们都是怎么过的kyc啊",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:26:30 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wfk5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157576-1",
-      "title": "真嗨啊，昨天刚开的Pro，猛蹬掉~60%额度，重置了，然后明天还有续杯",
-      "summary": "GPT这波很咯啊，这一对比，我原来开的Plus果然不香了，哈哈哈哈",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:20:59 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wetg",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157575-1",
-      "title": "现在登录tiktok不需要家庭宽带了吧？",
-      "summary": "用dmit的小鸡这样的机房IP也可以持续运营tk了么？有懂的大佬吗？",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:18:36 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34we2r",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157574-1",
-      "title": "aws身份认证咋搞？有佬搞过吗",
-      "summary": "我用的是u卡。。。",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:16:23 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wdc2",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157573-1",
-      "title": "收一台云途的日本 JP.BGP.Nano 年付187.5的",
-      "summary": "要带IX端口Rt带价格来可以溢价~~~~",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:15:55 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wcld",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157572-1",
-      "title": "GPT明天即将重置",
-      "summary": "rt",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:12:20 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wbuo",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157571-1",
-      "title": "【收】VMISS US.LA.TRI.Core 9CAD 月付，手持 Basic4.5CAD 可换",
-      "summary": "收一台VMISSUS.LA.TRI.Core，9CAD月付版。手里有一台Basic，可补差价换，也可直接收。有意出的大佬带价PM，感谢！",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:11:04 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34wb3z",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157570-1",
-      "title": "【收】+150 PPFlight，global，33年付",
-      "summary": "+30～50收，Datawave，USPremium黑五套餐，年付368/648+100～200收，panstar，LAXPre.DC2折扣款，最好是mini，lightlayer，新加坡小水管，配置忘了",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:10:00 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vusp",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157569-1",
-      "title": "想发泰国TK 有好一点的干净一点小鸡鸡推荐吗？",
-      "summary": "我是刚刚学跨境电商老师说，做TK必须发视频引流，然后好像这养号啥的都挺麻烦的，一定要有一个干净，固定的一直登录，然后在这上发作品。但是我也不太懂这些东西，这是纯新手，然后希望有知道的懂的大佬能给推荐一下，超级感谢！",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:08:34 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vu20",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157568-1",
-      "title": "一天无限 Astra 6.3 能用来干啥",
+      "url": "https://www.nodeseek.com/post-1157973-1",
+      "title": "Oh Bero，这个圣诞我都对你做了什么？？？",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:57 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:41:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vtbb",
+      "id": "h373iyt",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157567-1",
-      "title": "找一个isp代理商，陆续给量",
-      "summary": "美国，ip质量，c段，欺诈分，然后建议是三大运营商或者说第二梯队的",
+      "url": "https://www.nodeseek.com/post-1157972-1",
+      "title": "ShockHosting FRA VPS测试",
+      "summary": "硬件基准IPv4质量IPv6质量网络测速",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:17 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:40:49 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vskm",
+      "id": "h373i84",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157566-1",
-      "title": "大家手头都有几只小鸡，我5只小鸡三个玩具鸡，俩个建站鸡，都玩不过来了，你们怎么管理那么多小鸡",
+      "url": "https://www.nodeseek.com/post-1157971-1",
+      "title": "chatgpt plus真变垃圾了",
+      "summary": "刚重置的额度，网页使用6.3Astra中问了一个问题连续聊天不到二十分钟，额度下去7%",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:40:21 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h373hhf",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157970-1",
+      "title": "【收】+250收Bero 89o十周年款",
+      "summary": "10周年89o那一款的",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:40:07 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h373165",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157969-1",
+      "title": "你们的VIP Cloud开通了吗",
+      "summary": "昨天买的活动款什么时候开通，等好久",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:39:48 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h3730fg",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157968-1",
+      "title": "请各位大佬帮忙评估下Racknerd之前黑五机器是否还有续费必要",
+      "summary": "我24年购买的racknerd黑五优惠🐔（24.91刀的2C2.5G40GB1Tbps3TB），之前在爱尔兰Dublin机房，三网延迟都高，但线路啥的好歹连通。最近换到美西洛杉矶DC03机房（看网上说dc02、dc03、圣何塞国内访问友好，不小心选择了dc03）,分配了192.129.*.*ip，ping延迟还好",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:39:36 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372zor",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157967-1",
+      "title": "+30 【收】PPF LITE M2或者PLUS S2",
+      "summary": "如题，收收收哪位大佬忍痛割爱。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:38:08 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372yy2",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157966-1",
+      "title": "佬们现在都用什么工具激活 Windows？",
+      "summary": "想问问各位佬，现在激活Windows10/11都用什么工具？有没有比较干净、靠谱、没有捆绑软件的？求佬们推荐一下，感谢！",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:38:02 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372y7d",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157965-1",
+      "title": "老车 Spotify 尼区 包年65米，跳车3个位，现补位，可帮换区 需要联系",
+      "summary": "老车Spotify尼区包年65米需要联系TG：https://t.me/maopeter正常这车很稳定，万一翻车会按比例售后，放心上",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:37:57 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372xgo",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157964-1",
+      "title": "有关苹果资源机的问题，想咨询一下有经验的佬",
+      "summary": "小弟刚在拍拍京东自营店买了部17pm资源机商家标注的是准新、电池健康度100%想请教一下各位大佬，这种机器到手怎么验机",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:37:04 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372wpz",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157963-1",
+      "title": "居然是真的，反重力把我硬盘干掉两次",
+      "summary": "我还以为这些都是营销号的假消息，‘结果前天反重力把我硬盘干掉两次，才反应过来。刚好在那个版本蹬的太狠了，后边我把硬盘接口线拔了重插，顺便更新反重力才好了。",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:57 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372vza",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157962-1",
+      "title": "【出】kiro学生号，充值自己的账号，可以用12个月，120",
+      "summary": "质保首登，规矩是这样的，可以谷歌、github，我的号4个月没啥事，用满12个月相当于一个月10块钱",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:40 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372v8l",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157961-1",
+      "title": "180出taxi la 30刀年付 剩余394天",
+      "summary": "push出！💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m88.135.*.*[0m[4mhttps://github.com/xykt/HardwareQu",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:35 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372uhw",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157960-1",
+      "title": "6.3astra好像变笨了",
+      "summary": "开MAX让他升级一个项目，不仅毫无亮点，UI也一般般，功能也没法一步到位，还得调。似乎跟前两代没啥区别",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:36:32 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372e6m",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157959-1",
+      "title": "溢价2000收华南1699带对端，总价2600收1888",
+      "summary": "溢价2000收华南1699带对端",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:35:38 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372dfx",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157958-1",
+      "title": "【收】剩余价值 + ¥240 收 · Vmiss · US.LA.TRI.Basic ·八折年付40cad",
+      "summary": "收购信息目标机器：VmissUS.LA.TRI.Basic目标配置：CPU：1C，内存：1G，硬盘：10G，带宽：200M，流量：500G续费金额/周期：C$40.00（CAD加拿大元）/年付收购价格：剩余价值+¥260.00收",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:33:56 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372cp8",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157957-1",
+      "title": "【出】原价出taxi la isp 3$/月",
+      "summary": "如题，21出直接push，刚买的发现转年付是30$不是24$，退款得发工单所以原价出了",
+      "kind": "freebie",
+      "category": "vps",
+      "obtain": "conditional",
+      "imageUrl": null,
+      "publishedAt": "Sat, 26 Dec 2026 03:33:45 GMT",
+      "expiresAt": null,
+      "tags": [
+        "nodeseek"
+      ]
+    },
+    {
+      "id": "h372byj",
+      "source": "nodeseek",
+      "sourceName": "NodeSeek · 福利",
+      "url": "https://www.nodeseek.com/post-1157956-1",
+      "title": "正价付费gemini，感觉不一样了",
       "summary": "",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:07:16 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:32:50 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vrtx",
+      "id": "h372b7u",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157565-1",
-      "title": "如果为了重置而加班，那么用 AI 是解放自己还是更好做牛马",
-      "summary": "用不完才是常态，下班远离工作才是正解，特别是重置前熬夜花token不是本末倒置",
+      "url": "https://www.nodeseek.com/post-1157955-1",
+      "title": "圣诞节openai发福利，免费一席位Business",
+      "summary": "绑卡直接领取领取链接",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:06:22 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:32:37 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
       ]
     },
     {
-      "id": "h34vr38",
+      "id": "h372ah5",
       "source": "nodeseek",
       "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157564-1",
-      "title": "Codex 重設已到帳",
-      "summary": "快登吧，我的朋友們，我好虧，週額度重設就在明天",
+      "url": "https://www.nodeseek.com/post-1157954-1",
+      "title": "giffgaff封号问题",
+      "summary": "之前刚激活一个月就收到了封号邮件，app也打不开，我以为这就封号了呢，然后把esim断开之后就没管，前两天把app下回来发现能登上了，然后卡也有信号，这是封还是没封",
       "kind": "freebie",
       "category": "vps",
       "obtain": "conditional",
       "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 23:06:09 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vqcj",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157563-1",
-      "title": "dmit la 挂了么?",
-      "summary": "出現錯誤操作未能完成，請稍後再試。(ref7a6fa07d83)",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:59:27 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vplu",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157562-1",
-      "title": "😭 openai 这是要我猝死吗，pro 重置一次然后说明天再重置一次",
-      "summary": "",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:59:26 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vov5",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157561-1",
-      "title": "咨询：paypal争议时效，收鸡有PP付款的可以收不？",
-      "summary": "paypal争议时效，收机有PP付款的可以收不？收VPS发现他账单是pp付款的百度搜索的是180天内可以争议，但是看论坛搜索1年内都可以争议请dajiba答疑（如果他的PP支付超过180天是不是可以收）",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:58:39 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34vo4g",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157560-1",
-      "title": "gpt明天还有一次重置",
-      "summary": "就这？双倍额度也没有，自然重置跟重置卡到期前重置一点诚意没有",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:55:56 GMT",
-      "expiresAt": null,
-      "tags": [
-        "nodeseek"
-      ]
-    },
-    {
-      "id": "h34v7t6",
-      "source": "nodeseek",
-      "sourceName": "NodeSeek · 福利",
-      "url": "https://www.nodeseek.com/post-1157559-1",
-      "title": "GPT终于重置了",
-      "summary": "rt，pro感觉还能蹬完，下午有一张重置卡到期，PLUS肯定是蹬不完了",
-      "kind": "freebie",
-      "category": "vps",
-      "obtain": "conditional",
-      "imageUrl": null,
-      "publishedAt": "Fri, 25 Dec 2026 22:54:06 GMT",
+      "publishedAt": "Sat, 26 Dec 2026 03:31:47 GMT",
       "expiresAt": null,
       "tags": [
         "nodeseek"
